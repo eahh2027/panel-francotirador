@@ -96,9 +96,8 @@ function render(){
  S.c.setData(K.t.map((t,i)=>({time:t,open:K.o[i],high:K.h[i],low:K.l[i],close:K.c[i]})));
  S.phase.setData(CH.opt.fase?K.t.map((t,i)=>({time:t,value:1,color:FCOLA[K.F[i]||0]})):[]);
  S.e21.setData(CH.opt.e21?series(K,K.e21):[]);S.e50.setData(CH.opt.e50?series(K,K.e50):[]);S.e200.setData(CH.opt.e200?series(K,K.e200):[]);
- S.lnU.applyOptions({color:UP});S.lnD.applyOptions({color:DN});
- S.lnU.setData(K.t.map((t,i)=>K.D[i]==1&&K.LN[i]!=null?{time:t,value:K.LN[i]}:{time:t}));
- S.lnD.setData(K.t.map((t,i)=>K.D[i]==-1&&K.LN[i]!=null?{time:t,value:K.LN[i]}:{time:t}));
+ S.lnU.setData(K.t.map((t,i)=>K.LN[i]==null||!K.D[i]?{time:t}:{time:t,value:K.LN[i],color:(i>0&&K.D[i]!=K.D[i-1])?'rgba(0,0,0,0)':(K.D[i]==1?UP:DN)}));
+ S.lnD.setData([]);S.lnU.applyOptions({color:K.D[K.N-1]==1?UP:DN});
  S.vo.setData(K.t.map((t,i)=>({time:t,value:K.v[i]||0,color:K.hv[i]?'#ffc857':(K.c[i]>=K.o[i]?'rgba(94,230,168,.45)':'rgba(255,107,133,.45)')})));
  S.sq.setData(series(K,K.mom,(m,i)=>{const p=K.mom[i-1]??m;return {color:m>=0?(m>p?'#39e639':'#1f8a44'):(m<p?'#ff3b3b':'#8f2a2a')};}));
  S.sqd.setData(K.t.map((t,i)=>({time:t,value:0,color:K.sqz[i]==1?'#0b0b0b':K.sqz[i]==-1?'#6f7cff':'#8f7aa8'})));
