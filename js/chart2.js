@@ -260,6 +260,7 @@ function controls(){
  const A=APP.ASSETS.find(x=>x.key==CH.a);
  $('ch-as').innerHTML=APP.ASSETS.map(a=>'<button type="button" class="pill'+(a.key==CH.a?' on':'')+'" data-a2="'+a.key+'">'+(a.inv?'USDT.D':a.name)+'</button>').join('');
  $('ch-tf').innerHTML=APP.ALLTF.map(([k,n])=>{const dis=A.inv&&!['60','240','1D','1W'].includes(k);return '<button type="button" class="pill tfp'+(k==CH.tf?' on':'')+'" data-tf2="'+k+'"'+(dis?' disabled':'')+'>'+n+'</button>';}).join('');
+ $('ch-tfside').innerHTML='<span class="tfs-k">'+(A.inv?'USDT.D':A.key)+'</span>'+APP.ALLTF.map(([k,n])=>{const dis=A.inv&&!['60','240','1D','1W'].includes(k);return '<button type="button" class="tfb'+(k==CH.tf?' on':'')+'" data-tf2="'+k+'"'+(dis?' disabled':'')+' aria-pressed="'+(k==CH.tf)+'">'+n+'</button>';}).join('');
  const tg=(k,n)=>'<button type="button" class="pill sm'+(CH.opt[k]?' on':'')+'" data-opt="'+k+'">'+n+'</button>';
  $('ch-opt').innerHTML=tg('e21','EMA 21')+tg('e50','EMA 50')+tg('e200','EMA 200')+tg('sr','Soportes y resistencias')+tg('pat','Patrones')+tg('fase','Fondo de fases')+tg('blue','Manos grandes');
  const md=(k,n)=>'<button type="button" class="pill tool'+(CH.mode==k?' on':'')+'" data-mode="'+k+'">'+n+'</button>';
