@@ -1,0 +1,82 @@
+/* Indicadores del Francotirador: funciones puras sobre velas [t,o,h,l,c,v] */
+(function(G){
+'use strict';
+function rma(a,n){const o=[];let s=null;for(let i=0;i<a.length;i++){const v=a[i];if(v==null||isNaN(v)){o.push(s);continue;}if(s==null){if(i>=n-1){let t=0,k=0;for(let j=i-n+1;j<=i;j++){if(a[j]!=null){t+=a[j];k++;}}s=t/k;}o.push(s);}else{s=(s*(n-1)+v)/n;o.push(s);}}return o;}
+function sma(a,n){const o=[];for(let i=0;i<a.length;i++){if(i<n-1){o.push(null);continue;}let t=0,ok=true;for(let j=i-n+1;j<=i;j++){if(a[j]==null){ok=false;break;}t+=a[j];}o.push(ok?t/n:null);}return o;}
+function ema(a,n){const o=[];const k=2/(n+1);let e=null;for(let i=0;i<a.length;i++){const v=a[i];if(v==null){o.push(e);continue;}e=e==null?v:v*k+e*(1-k);o.push(e);}return o;}
+function stdev(a,n){const m=sma(a,n);return a.map((v,i)=>{if(m[i]==null)return null;let t=0;for(let j=i-n+1;j<=i;j++)t+=(a[j]-m[i])**2;return Math.sqrt(t/n);});}
+function rsiF(c,n){const g=[null],l=[null];for(let i=1;i<c.length;i++){const d=c[i]-c[i-1];g.push(Math.max(d,0));l.push(Math.max(-d,0));}const ag=rma(g,n),al=rma(l,n);return ag.map((x,i)=>x==null||al[i]==null?null:(al[i]==0?100:100-100/(1+x/al[i])));}
+function linreg(a,n){return a.map((v,i)=>{if(i<n-1)return null;let sx=0,sy=0,sxy=0,sxx=0;for(let k=0;k<n;k++){const y=a[i-n+1+k];if(y==null)return null;sx+=k;sy+=y;sxy+=k*y;sxx+=k*k;}const b=(n*sxy-sx*sy)/(n*sxx-sx*sx);return (sy-b*sx)/n+b*(n-1);});}
+function hiN(a,n,i){let m=-Infinity;for(let j=Math.max(0,i-n+1);j<=i;j++)if(a[j]!=null)m=Math.max(m,a[j]);return m;}
+function loN(a,n,i){let m=Infinity;for(let j=Math.max(0,i-n+1);j<=i;j++)if(a[j]!=null)m=Math.min(m,a[j]);return m;}
+function mfiF(tp,v,n){const noVol=v.every(x=>!x);return tp.map((x,i)=>{if(i<n)return null;let p=0,q=0;for(let j=i-n+1;j<=i;j++){const f=noVol?1:tp[j]*v[j];if(tp[j]>tp[j-1])p+=f;else if(tp[j]<tp[j-1])q+=f;}return q==0?100:100-100/(1+p/q);});}
+
+function calc(B){
+ const h=B.map(b=>b[2]),l=B.map(b=>b[3]),c=B.map(b=>b[4]),v=B.map(b=>b[5]||0),N=c.length;
+ const tr=c.map((x,i)=>i==0?h[i]-l[i]:Math.max(h[i]-l[i],Math.abs(h[i]-c[i-1]),Math.abs(l[i]-c[i-1])));
+ const atr=rma(tr,14);
+ const up=h.map((x,i)=>i==0?0:x-h[i-1]),dn=l.map((x,i)=>i==0?0:l[i-1]-x);
+ const pd=rma(up.map((u,i)=>u>dn[i]&&u>0?u:0),14),md=rma(dn.map((d,i)=>d>up[i]&&d>0?d:0),14);
+ const dip=pd.map((x,i)=>x==null?null:100*x/atr[i]),dim=md.map((x,i)=>x==null?null:100*x/atr[i]);
+ const adx=rma(dip.map((x,i)=>x==null?null:100*Math.abs(x-dim[i])/Math.max(x+dim[i],1e-10)),14);
+ const sm20=sma(c,20);
+ const mom=linreg(c.map((x,i)=>i<19?null:x-((hiN(h,20,i)+loN(l,20,i))/2+sm20[i])/2),20);
+ const sd20=stdev(c,20),trm=sma(tr,20);
+ const sqz=c.map((x,i)=>{if(sd20[i]==null||trm[i]==null)return 0;const bb=2*sd20[i],kc=1.5*trm[i];return bb<kc?1:(bb>kc?-1:0);});
+ const r=rsiF(c,14);
+ const e12=ema(c,12),e26=ema(c,26);const macd=c.map((x,i)=>e12[i]-e26[i]);const sig=ema(macd,9);const mh=macd.map((x,i)=>x-sig[i]);
+ const tp=B.map((b,i)=>(h[i]+l[i]+c[i])/3);
+ const mfi=mfiF(tp,v,14);
+ const bp=c.map((x,i)=>sm20[i]==null?null:100*(x-(sm20[i]-2*sd20[i]))/Math.max(4*sd20[i],1e-10));
+ const st=c.map((x,i)=>{if(i<20)return null;const hh=hiN(h,21,i),ll=loN(l,21,i);return hh==ll?50:100*(x-ll)/(hh-ll);});
+ const kt=c.map((x,i)=>[r[i],mfi[i],bp[i],st[i]].some(z=>z==null)?null:((r[i]-50)+(mfi[i]-50)+(Math.max(Math.min(bp[i],100),0)-50)+(st[i]-50))/4);const km=ema(kt,15);
+ let d=0,ln=null;const D=[],LN=[],SC=[];
+ for(let i=0;i<N;i++){
+  if(atr[i]==null||mom[i]==null||mom[i-1]==null||kt[i]==null||km[i]==null||adx[i]==null){D.push(0);LN.push(null);SC.push(0);continue;}
+  const sc=(adx[i]>20?(dip[i]>dim[i]?1:-1):0)+(mom[i]>0?1:-1)+(mom[i]>mom[i-1]?1:-1)+(r[i]>50?1:-1)+(mh[i]>mh[i-1]?1:-1)+(kt[i]>km[i]?1:-1);
+  const hl=(h[i]+l[i])/2,uL=hl-2*atr[i],dL=hl+2*atr[i];
+  if(d==0){d=sc>=0?1:-1;ln=d==1?uL:dL;}
+  else if(d==1){if(c[i]<ln||(sc<=-4&&c[i]<c[i-1])){d=-1;ln=dL;}else ln=Math.max(ln,uL);}
+  else{if(c[i]>ln||(sc>=4&&c[i]>c[i-1])){d=1;ln=uL;}else ln=Math.min(ln,dL);}
+  D.push(d);LN.push(ln);SC.push(sc);}
+ const bw=c.map((x,i)=>sm20[i]==null?null:sd20[i]/Math.max(Math.abs(sm20[i]),1e-10));
+ const vol=bw.map((x,i)=>{if(x==null||i<14||bw[i-14]==null)return null;let k=0;for(let j=1;j<=14;j++)if(bw[i-j]<=x)k++;return 100*k/14;});
+ const bas=sma(tp,25),dv=stdev(tp,25);
+ const boll=tp.map((x,i)=>bas[i]==null?null:((x-bas[i])/Math.max(4*dv[i],1e-10))*100);
+ const rt=rsiF(tp,14);
+ const stk=sma(tp.map((x,i)=>{if(i<20)return null;const hh=hiN(h,21,i),ll=loN(l,21,i);return hh==ll?50:100*(x-ll)/(hh-ll);}),3);
+ const mar=tp.map((x,i)=>[rt[i],mfi[i],boll[i],stk[i]].some(z=>z==null)?null:(rt[i]+mfi[i]+boll[i]+stk[i]/3)/2);
+ const med=ema(mar,15);
+ let nv=0;const nvi=c.map((x,i)=>{if(i>0&&v[i]<v[i-1])nv+=100*(x-c[i-1])/c[i-1];return nv;});
+ const nvm=ema(nvi,15);
+ const azul=nvi.map((x,i)=>{const hh=hiN(nvm,90,i),ll=loN(nvm,90,i);return hh==ll?0:(x-nvm[i])*100/(hh-ll);});
+ const F=[];let f=0;
+ for(let i=0;i<N;i++){const x=vol[i],p=i?vol[i-1]:null,a=adx[i],ap=i?adx[i-1]:null;
+  if(x==null||a==null){F.push(0);continue;}
+  if(f==0)f=x<=35?1:(x>=90?3:2);
+  if(x<=21)f=1;
+  else if(f==1&&x>=50)f=2;
+  else if(f==2&&a>=25&&(x>=90||(a>=30&&a>ap)))f=3;
+  else if(f==2&&x<35)f=1;
+  else if(f==3&&((p!=null&&x<p&&x<72)||(ap!=null&&a<ap&&ap>=25)))f=4;
+  else if(f==4&&x>=93&&a>ap)f=3;
+  F.push(f);}
+ const FD=[];let fd=0;for(let i=0;i<N;i++){const dd=D[i]||(mom[i]>=0?1:-1);if(F[i]==2||F[i]==3)fd=dd;FD.push(F[i]>=2?fd:0);}
+ const div=[];const rl=[],rh=[];
+ for(let i=5;i<N-3;i++){if(r[i]==null)continue;let isL=true,isH=true;for(let j=i-5;j<=i+3;j++){if(j==i||r[j]==null)continue;if(r[j]<=r[i])isL=false;if(r[j]>=r[i])isH=false;}
+  if(isL){const a=rl[rl.length-1];if(a!=null&&i-a>=5&&i-a<=60&&l[i]<l[a]&&r[i]>r[a])div.push([i+3,1,i]);rl.push(i);}
+  if(isH){const a=rh[rh.length-1];if(a!=null&&i-a>=5&&i-a<=60&&h[i]>h[a]&&r[i]<r[a])div.push([i+3,-1,i]);rh.push(i);}}
+ const shark=[];for(let i=21;i<N;i++){const lo=loN(l,20,i-1),hi=hiN(h,20,i-1);if(l[i]<lo&&c[i]>lo)shark.push([i,1]);else if(h[i]>hi&&c[i]<hi)shark.push([i,-1]);}
+ /* resumen de la última vela (mismo formato que el panel) */
+ const PH=[],PL=[];for(let i=3;i<N-3;i++){let isH=true,isL=true;for(let j=i-3;j<=i+3;j++){if(j==i)continue;if(h[j]>=h[i])isH=false;if(l[j]<=l[i])isL=false;}if(isH)PH.push(i);if(isL)PL.push(i);}
+ let sdir=0;if(PH.length>=2&&PL.length>=2){const hh=h[PH[PH.length-1]]>h[PH[PH.length-2]],hl=l[PL[PL.length-1]]>l[PL[PL.length-2]];sdir=hh&&hl?1:(!hh&&!hl?-1:0);}
+ let divUpAgo=-1,divDnAgo=-1;
+ if(rl.length>=2){const a=rl[rl.length-2],b=rl[rl.length-1];if(b-a>=5&&b-a<=60&&l[b]<l[a]&&r[b]>r[a]&&N-1-b<=12)divUpAgo=N-1-b;}
+ if(rh.length>=2){const a=rh[rh.length-2],b=rh[rh.length-1];if(b-a>=5&&b-a<=60&&h[b]>h[a]&&r[b]<r[a]&&N-1-b<=12)divDnAgo=N-1-b;}
+ let shUp=0,shDn=0;for(let i=N-5;i<N;i++){if(i<21)continue;const lo=loN(l,20,i-1),hi=hiN(h,20,i-1);if(l[i]<lo&&c[i]>lo)shUp=1;if(h[i]>hi&&c[i]<hi)shDn=1;}
+ let flipAgo=null;for(let i=N-1;i>0;i--){if(D[i]!=D[i-1]){flipAgo=N-1-i;break;}}
+ const sum={close:c[N-1],chg:Math.round(10000*(c[N-1]-c[N-2])/c[N-2])/100,line:D[N-1],lineLvl:LN[N-1],flipAgo,votes:SC[N-1],rsi:r[N-1],struct:sdir,divUpAgo,divDnAgo,shUp,shDn,phase:F[N-1],phaseDir:FD[N-1],time:B[N-1][0]};
+ return {N,h,l,c,o:B.map(b=>b[1]),t:B.map(b=>b[0]),adx,mom,sqz,r,D,LN,SC,vol,mar,med,azul,F,FD,div,shark,sum};
+}
+G.FR={calc};
+})(window);
