@@ -116,7 +116,7 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
 .chlinks{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}
 .tfs{gap:5px}.tfp{min-width:46px;padding:9px 8px}.pill[disabled]{opacity:.35;cursor:not-allowed}
 .pill.sm{font-size:13px;padding:7px 10px;min-height:36px}.tools .pill{font-size:13px;padding:8px 10px}
-#ch-ltf{align-items:center}#ch-ltf span{font-size:13px;color:var(--mut);margin-right:4px}
+#ch-ltf,#ch-panes{align-items:center}#ch-ltf span,#ch-panes span{font-size:13px;color:var(--mut);margin-right:4px}
 .hint{font-size:13px;color:var(--mut);margin:2px 0 8px}
 #lw{width:100%;height:760px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
 .sigs{display:grid;gap:8px;margin:6px 0 10px}
@@ -196,6 +196,7 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
  <div class="ch-card" id="ch-card" aria-live="polite"></div>
  <div class="pills tools" id="ch-tools" aria-label="Herramientas"></div>
  <p class="hint" id="ch-hint"></p>
+ <div class="pills" id="ch-panes" aria-label="Tamaño de paneles"></div>
  <div id="lw" role="img" aria-label="Gráfico de velas con la línea Francotirador, volumen, ADX y Squeeze, volatilidad, Koncorde y RSI"></div>
  <div class="pills" id="ch-opt" aria-label="Indicadores visibles" style="margin-top:10px"></div>
  <div class="chlinks"><a class="go" id="ch-tv" href="#" target="_blank" rel="noopener">Abrir en TradingView</a><span class="foot">Gráfico: TradingView Lightweight Charts™</span></div>
@@ -211,7 +212,7 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
  </div>
  <details><summary>Cómo leer y usar el gráfico</summary>
  <dl>
-  <dt>Moverte como en TradingView</dt><dd>Pellizca o usa la rueda del mouse para el zoom, arrastra para moverte, arrastra el eje de precios para estirar o comprimir las velas y toca dos veces el eje para reajustar. Puedes arrastrar la separación entre paneles para cambiar su tamaño.</dd>
+  <dt>Moverte como en TradingView</dt><dd>Pellizca o usa la rueda del mouse para el zoom en el tiempo. Arrastra el eje derecho de cualquier panel (precio, volumen, Squeeze, volatilidad, Koncorde o RSI) para estirarlo o comprimirlo por separado; doble toque en ese eje lo reajusta. Con ↕ Mover libre arrastras el gráfico también hacia arriba y abajo. Con los botones de Tamaño de paneles agrandas o achicas cada panel (normal → grande → muy grande → chico), o arrastras la separación entre paneles. ⟲ Auto devuelve todo al ajuste automático.</dd>
   <dt>Semáforo</dt><dd>Cada fila es una temporalidad: 🎯 línea, Squeeze, ADX, RSI, Koncorde y energía (⚡ amarillo si la volatilidad pasa de 50%). Verde a favor de subir y rojo a favor de bajar (en la USDT.D al revés). ⚡⚡ significa sincronía perfecta: los 5 indicadores de dirección alineados y con energía.</dd>
   <dt>Sincronía, entrada y salida</dt><dd>En 4h, diario y semanal: ⚡ SINCRONÍA cuando los 6 indicadores se alinean. Desde ahí se busca la 🎯 ENTRADA en la temporalidad chica que elijas (1m a 30m), cuando su línea cambia a favor. 🚪 SALIDA cuando la temporalidad grande se da vuelta, entra en agotamiento o el Koncorde se cruza en contra.</dd>
   <dt>Soportes y resistencias</dt><dd>Zonas donde el precio giró varias veces (×n es el número de toques) en la temporalidad que estás viendo. Verdes debajo del precio (soportes) y rojas encima (resistencias).</dd>
@@ -224,7 +225,7 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
 <div class="toasts" id="toasts" aria-live="assertive"></div>
 <script src="js/ind.js?v=2"></script>
 <script src="https://unpkg.com/lightweight-charts@5.1.0/dist/lightweight-charts.standalone.production.js"></script>
-<script src="js/chart2.js?v=3"></script>
+<script src="js/chart2.js?v=4"></script>
 <script src="js/app.js?v=2"></script>
 </body>
 </html>
