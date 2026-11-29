@@ -6,7 +6,7 @@ const LW=window.LightweightCharts;
 const ls={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
 const HTF=['240','1D','1W'],LTFS=['1','3','5','15','30'];
 const DEC={BTC:1,ETH:2,SOL:3,USDTD:3};
-const CH=window.CH={a:'BTC',tf:'240',ltf:ls.get('fr_ltf','5'),opt:Object.assign({e21:true,e50:true,e200:false,sr:true,pat:true,blue:false,fase:true},ls.get('fr_opt',{})),mode:'pan',sel:null,loadedKey:'',ready:false};
+const CH=window.CH={a:'BTC',tf:'240',ltf:ls.get('fr_ltf','5'),opt:Object.assign({e21:true,e50:true,e200:false,sr:true,pat:true,blue:false,fase:true,free:false,ps:[1,1,1,1,1,1]},ls.get('fr_opt',{})),mode:'pan',sel:null,loadedKey:'',ready:false};
 let chart=null,S={},mk=null,priceLines=[],zoneFirst=null,lastPrice={};
 let DRAW=ls.get('fr_draw',{}),ALERTS=ls.get('fr_alerts',{}),SEEN=ls.get('fr_seen',{}),firstEval=true;
 /* ---------- avisos: sonido, vibración, notificación ---------- */
@@ -38,7 +38,7 @@ function create(){
    tickMarkFormatter:(t,type)=>{const d=new Date(t*1000);if(type==0)return String(d.getFullYear());if(type==1)return d.toLocaleDateString('es',{month:'short'});if(type==2)return d.toLocaleDateString('es',{day:'numeric',month:'short'});return d.toLocaleTimeString('es',{hour:'2-digit',minute:'2-digit'});}},
   localization:{locale:'es-ES',timeFormatter:t=>fmtTime(t,CH.tf)},
   handleScale:{axisPressedMouseMove:{time:true,price:true},axisDoubleClickReset:{time:true,price:true},mouseWheel:true,pinch:true},
-  handleScroll:{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:false}});
+  handleScroll:{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:!!CH.opt.free}});
  const base={lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false};
  /* panel 0: precio */
  S.phase=chart.addSeries(LW.HistogramSeries,Object.assign({},base,{priceScaleId:'ph',base:0}),0);
@@ -77,8 +77,12 @@ function create(){
  chart.subscribeClick(onClick);
  CH.ready=true;
 }
-function sizePanes(){try{const w=$('lw').clientWidth,H=w<600?[330,60,95,70,115,85]:[420,70,110,80,135,100];const tot=H.reduce((a,b)=>a+b,0)+36;$('lw').style.height=tot+'px';
+function sizePanes(){try{const w=$('lw').clientWidth,B=w<600?[330,60,95,70,115,85]:[420,70,110,80,135,100],H=B.map((h,i)=>Math.round(h*((CH.opt.ps||[])[i]||1)));const tot=H.reduce((a,b)=>a+b,0)+36;$('lw').style.height=tot+'px';
  requestAnimationFrame(()=>{try{chart.resize($('lw').clientWidth,tot);const P=chart.panes();P.forEach((p,i)=>{if(!H[i])return;if(p.setStretchFactor)p.setStretchFactor(H[i]/100);else p.setHeight(H[i]);});}catch(e){}});}catch(e){}}
+const PANES=['Precio','Volumen','Squeeze','Volatilidad','Koncorde','RSI'];
+function allScales(){return [S.c,S.vo,S.sq,S.adx,S.en,S.kM,S.rsi].map(x=>x.priceScale());}
+function applyFree(){try{chart.applyOptions({handleScroll:{vertTouchDrag:!!CH.opt.free,pressedMouseMove:true}});if(CH.opt.free)S.c.priceScale().applyOptions({autoScale:false});}catch(e){}}
+function autoAll(){try{allScales().forEach(p=>p.applyOptions({autoScale:true}));}catch(e){}fitRecent();}
 function fitRecent(){const K=cur();if(!K||!chart)return;const n=$('lw').clientWidth<600?80:140;setTimeout(()=>{try{chart.timeScale().setVisibleLogicalRange({from:K.N-n,to:K.N+4});S.c.priceScale().applyOptions({autoScale:true});}catch(e){}},60);}
 const cur=()=>APP.get(CH.a,CH.tf);
 /* ---------- datos al gráfico ---------- */
@@ -259,20 +263,24 @@ function controls(){
  const tg=(k,n)=>'<button type="button" class="pill sm'+(CH.opt[k]?' on':'')+'" data-opt="'+k+'">'+n+'</button>';
  $('ch-opt').innerHTML=tg('e21','EMA 21')+tg('e50','EMA 50')+tg('e200','EMA 200')+tg('sr','Soportes y resistencias')+tg('pat','Patrones')+tg('fase','Fondo de fases')+tg('blue','Manos grandes');
  const md=(k,n)=>'<button type="button" class="pill tool'+(CH.mode==k?' on':'')+'" data-mode="'+k+'">'+n+'</button>';
- $('ch-tools').innerHTML=md('pan','✋ Mover')+md('alert','🔔 Alerta')+md('line','— Línea')+md('zone','▭ Zona')+md('erase','🗑 Borrar')+'<button type="button" class="pill tool" id="ch-end">⇥ Última vela</button><button type="button" class="pill tool" id="ch-fit">⤢ Ver todo</button>';
+ $('ch-tools').innerHTML=md('pan','✋ Mover')+md('alert','🔔 Alerta')+md('line','— Línea')+md('zone','▭ Zona')+md('erase','🗑 Borrar')+'<button type="button" class="pill tool'+(CH.opt.free?' on':'')+'" id="ch-free" aria-pressed="'+!!CH.opt.free+'">↕ Mover libre</button><button type="button" class="pill tool" id="ch-auto">⟲ Auto</button><button type="button" class="pill tool" id="ch-end">⇥ Última vela</button><button type="button" class="pill tool" id="ch-fit">⤢ Ver todo</button>';
+ const SZ={0.5:'chico',1:'normal',1.8:'grande',3:'muy grande'};$('ch-panes').innerHTML='<span>Tamaño de paneles</span>'+PANES.map((n,i)=>{const m=(CH.opt.ps||[])[i]||1;return '<button type="button" class="pill sm'+(m!=1?' on':'')+'" data-pane="'+i+'" title="Toca para cambiar el tamaño">'+n+' · '+(SZ[m]||'normal')+'</button>';}).join('');
  $('ch-ltf').innerHTML='<span>Entradas en</span>'+LTFS.map(k=>'<button type="button" class="pill sm'+(k==CH.ltf?' on':'')+'" data-ltf="'+k+'">'+APP.TFN[k]+'</button>').join('');
  $('ch-tv').href=APP.tvURL(A.tv,CH.tf=='1D'?'1D':CH.tf=='1W'?'1W':CH.tf);
- $('ch-hint').textContent=CH.mode=='alert'?'Toca el precio en el gráfico donde quieres la alerta.':CH.mode=='line'?'Toca el precio donde quieres la línea.':CH.mode=='zone'?(zoneFirst==null?'Toca el primer borde de la zona.':'Toca el segundo borde.'):CH.mode=='erase'?'Toca la línea, zona o alerta que quieres borrar.':'Pellizca o usa la rueda para el zoom · arrastra el eje de precios para estirar · doble toque en el eje para reajustar.';
+ $('ch-hint').textContent=CH.mode=='alert'?'Toca el precio en el gráfico donde quieres la alerta.':CH.mode=='line'?'Toca el precio donde quieres la línea.':CH.mode=='zone'?(zoneFirst==null?'Toca el primer borde de la zona.':'Toca el segundo borde.'):CH.mode=='erase'?'Toca la línea, zona o alerta que quieres borrar.':(CH.opt.free?'Mover libre: arrastra el gráfico en cualquier dirección. Toca ⟲ Auto para volver al ajuste automático.':'Pellizca para el zoom · arrastra el eje derecho de cada panel para estirarlo por separado · doble toque en el eje para reajustarlo.');
  updAlertBtn();
 }
 document.addEventListener('click',e=>{
- const t=e.target.closest('[data-a2],[data-tf2],[data-opt],[data-mode],[data-ltf],[data-del],#ch-end,#ch-fit,#ch-sound,#ch-addalert,#ch-sigtoggle');if(!t)return;
+ const t=e.target.closest('[data-a2],[data-tf2],[data-opt],[data-mode],[data-ltf],[data-del],[data-pane],#ch-end,#ch-fit,#ch-sound,#ch-addalert,#ch-sigtoggle,#ch-free,#ch-auto');if(!t)return;
  if(t.dataset.a2){CH.set(t.dataset.a2,(t.dataset.a2=='USDTD'&&!['60','240','1D','1W'].includes(CH.tf))?'240':CH.tf);return;}
  if(t.dataset.tf2){CH.set(CH.a,t.dataset.tf2);return;}
  if(t.dataset.opt){CH.opt[t.dataset.opt]=!CH.opt[t.dataset.opt];ls.set('fr_opt',CH.opt);}
  else if(t.dataset.mode){CH.mode=t.dataset.mode;zoneFirst=null;}
  else if(t.dataset.ltf){CH.ltf=t.dataset.ltf;ls.set('fr_ltf',CH.ltf);}
  else if(t.dataset.del){const k=t.dataset.del[0],j=+t.dataset.del.slice(1);if(k=='a'){ALERTS[CH.a].splice(j,1);ls.set('fr_alerts',ALERTS);}else{DRAW[CH.a].splice(j,1);ls.set('fr_draw',DRAW);}}
+ else if(t.dataset.pane){const i=+t.dataset.pane,cyc=[1,1.8,3,0.5],ps=CH.opt.ps=(CH.opt.ps||[1,1,1,1,1,1]).slice();ps[i]=cyc[(cyc.indexOf(ps[i]||1)+1)%cyc.length];ls.set('fr_opt',CH.opt);sizePanes();controls();return;}
+ else if(t.id=='ch-free'){CH.opt.free=!CH.opt.free;ls.set('fr_opt',CH.opt);applyFree();if(!CH.opt.free)autoAll();controls();return;}
+ else if(t.id=='ch-auto'){autoAll();return;}
  else if(t.id=='ch-end'){chart.timeScale().scrollToRealTime();return;}
  else if(t.id=='ch-fit'){chart.timeScale().fitContent();return;}
  else if(t.id=='ch-sound'){enableAlerts();return;}
