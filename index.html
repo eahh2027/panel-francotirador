@@ -151,6 +151,12 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
 .toast.ok{border-left-color:var(--long)}.toast.exit{border-left-color:var(--spec)}.toast.alert{border-left-color:#00f0ff}.toast.out{opacity:0}
 .toast b{display:block;font-size:14px}.toast span{font-size:13px;color:var(--mut)}
 @media(max-width:600px){#lw{height:700px}.fut b{font-size:15px}.sm-h,.sm-r{grid-template-columns:38px repeat(6,24px) 32px 1fr}}
+.lwbox{display:flex;gap:10px;align-items:flex-start}.lwbox #lw{flex:1;min-width:0}
+.tfside{position:sticky;top:76px;display:flex;flex-direction:column;gap:6px;width:58px;flex:none}
+.tfs-k{font-size:12px;color:var(--mut);text-align:center;margin-bottom:2px}
+.tfb{font:600 13px/1 Inter,sans-serif;color:var(--mut);background:var(--panel);border:1px solid var(--line);border-radius:8px;min-height:40px;cursor:pointer}
+.tfb:hover{border-color:var(--dusk);color:var(--ink)}.tfb.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.tfb[disabled]{opacity:.35;cursor:not-allowed}
+@media(max-width:700px){.lwbox{flex-direction:column-reverse;gap:6px}.lwbox #lw{width:100%}.tfside{position:sticky;top:64px;z-index:4;flex-direction:row;width:auto;overflow-x:auto;background:var(--bg);padding:4px 0}.tfside .tfb{min-width:44px;padding:0 8px}.tfs-k{display:none}}
 </style>
 </head>
 <body>
@@ -197,7 +203,7 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
  <div class="pills tools" id="ch-tools" aria-label="Herramientas"></div>
  <p class="hint" id="ch-hint"></p>
  <div class="pills" id="ch-panes" aria-label="Tamaño de paneles"></div>
- <div id="lw" role="img" aria-label="Gráfico de velas con la línea Francotirador, volumen, ADX y Squeeze, volatilidad, Koncorde y RSI"></div>
+ <div class="lwbox"><div id="lw" role="img" aria-label="Gráfico de velas con la línea Francotirador, volumen, ADX y Squeeze, volatilidad, Koncorde y RSI"></div><nav class="tfside" id="ch-tfside" aria-label="Cambiar temporalidad"></nav></div>
  <div class="pills" id="ch-opt" aria-label="Indicadores visibles" style="margin-top:10px"></div>
  <div class="chlinks"><a class="go" id="ch-tv" href="#" target="_blank" rel="noopener">Abrir en TradingView</a><span class="foot">Gráfico: TradingView Lightweight Charts™</span></div>
  <div class="cols" style="margin-top:22px">
@@ -225,7 +231,7 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
 <div class="toasts" id="toasts" aria-live="assertive"></div>
 <script src="js/ind.js?v=2"></script>
 <script src="https://unpkg.com/lightweight-charts@5.1.0/dist/lightweight-charts.standalone.production.js"></script>
-<script src="js/chart2.js?v=4"></script>
+<script src="js/chart2.js?v=5"></script>
 <script src="js/app.js?v=2"></script>
 </body>
 </html>
