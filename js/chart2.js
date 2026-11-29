@@ -8,6 +8,7 @@ const HTF=['240','1D','1W'],LTFS=['1','3','5','15','30'];
 const DEC={BTC:1,ETH:2,SOL:3,USDTD:3};
 const CH=window.CH={a:'BTC',tf:'240',ltf:ls.get('fr_ltf','5'),opt:Object.assign({e21:true,e50:true,e200:false,sr:true,pat:true,blue:false,fase:true,free:false,ps:[1,1,1,1,1,1]},ls.get('fr_opt',{})),mode:'pan',sel:null,loadedKey:'',ready:false};
 let chart=null,S={},mk=null,priceLines=[],zoneFirst=null,lastPrice={};
+let VIEW=Object.assign({bs:(window.innerWidth<600?6:8),ro:18},ls.get('fr_view',{}));
 let DRAW=ls.get('fr_draw',{}),ALERTS=ls.get('fr_alerts',{}),SEEN=ls.get('fr_seen',{}),firstEval=true;
 /* ---------- avisos: sonido, vibración, notificación ---------- */
 let actx=null;
@@ -34,11 +35,12 @@ function create(){
   grid:{vertLines:{color:'rgba(58,40,64,.45)'},horzLines:{color:'rgba(58,40,64,.45)'}},
   crosshair:{mode:LW.CrosshairMode.Normal,vertLine:{color:'#8f7aa8',labelBackgroundColor:'#3a2840'},horzLine:{color:'#8f7aa8',labelBackgroundColor:'#3a2840'}},
   rightPriceScale:{borderColor:'#3a2840',minimumWidth:64},
-  timeScale:{borderColor:'#3a2840',timeVisible:true,secondsVisible:false,rightOffset:6,barSpacing:7,
+  timeScale:{borderColor:'#3a2840',timeVisible:true,secondsVisible:false,rightOffset:VIEW.ro,barSpacing:VIEW.bs,minBarSpacing:0.3,fixLeftEdge:false,fixRightEdge:false,rightBarStaysOnScroll:false,shiftVisibleRangeOnNewBar:true,
    tickMarkFormatter:(t,type)=>{const d=new Date(t*1000);if(type==0)return String(d.getFullYear());if(type==1)return d.toLocaleDateString('es',{month:'short'});if(type==2)return d.toLocaleDateString('es',{day:'numeric',month:'short'});return d.toLocaleTimeString('es',{hour:'2-digit',minute:'2-digit'});}},
   localization:{locale:'es-ES',timeFormatter:t=>fmtTime(t,CH.tf)},
   handleScale:{axisPressedMouseMove:{time:true,price:true},axisDoubleClickReset:{time:true,price:true},mouseWheel:true,pinch:true},
-  handleScroll:{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:!!CH.opt.free}});
+  handleScroll:{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:!!CH.opt.free},kineticScroll:{mouse:true,touch:true}});
+ chart.timeScale().subscribeVisibleLogicalRangeChange(saveView);
  const base={lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false};
  /* panel 0: precio */
  S.phase=chart.addSeries(LW.HistogramSeries,Object.assign({},base,{priceScaleId:'ph',base:0}),0);
@@ -83,7 +85,9 @@ const PANES=['Precio','Volumen','Squeeze','Volatilidad','Koncorde','RSI'];
 function allScales(){return [S.c,S.vo,S.sq,S.adx,S.en,S.kM,S.rsi].map(x=>x.priceScale());}
 function applyFree(){try{chart.applyOptions({handleScroll:{vertTouchDrag:!!CH.opt.free,pressedMouseMove:true}});if(CH.opt.free)S.c.priceScale().applyOptions({autoScale:false});}catch(e){}}
 function autoAll(){try{allScales().forEach(p=>p.applyOptions({autoScale:true}));}catch(e){}freed=false;autoBtn();fitRecent();}
-function fitRecent(){const K=cur();if(!K||!chart)return;const n=$('lw').clientWidth<600?80:140;setTimeout(()=>{try{chart.timeScale().setVisibleLogicalRange({from:K.N-n,to:K.N+4});S.c.priceScale().applyOptions({autoScale:true});}catch(e){}},60);}
+let svT=null,applying=false;
+function saveView(lr){if(applying||!lr||!chart)return;clearTimeout(svT);svT=setTimeout(()=>{try{const K=cur();if(!K)return;const bs=chart.timeScale().options().barSpacing;const ro=Math.round((lr.to-(K.N-1))*10)/10;VIEW={bs,ro:Math.max(-50,Math.min(400,ro))};ls.set('fr_view',VIEW);}catch(e){}},250);}
+function fitRecent(){const K=cur();if(!K||!chart)return;applying=true;setTimeout(()=>{try{const w=$('lw').clientWidth,n=Math.max(10,w/VIEW.bs);chart.timeScale().applyOptions({barSpacing:VIEW.bs});chart.timeScale().setVisibleLogicalRange({from:K.N-1+VIEW.ro-n,to:K.N-1+VIEW.ro});S.c.priceScale().applyOptions({autoScale:true});autoBtn();}catch(e){}setTimeout(()=>{applying=false;},120);},60);}
 const cur=()=>APP.get(CH.a,CH.tf);
 /* ---------- datos al gráfico ---------- */
 const FCOLA=['rgba(143,122,168,0)','rgba(122,162,255,.10)','rgba(94,230,168,.10)','rgba(255,200,87,.11)','rgba(255,107,133,.11)'];
