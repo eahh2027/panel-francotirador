@@ -39,7 +39,7 @@ function create(){
    tickMarkFormatter:(t,type)=>{const d=new Date(t*1000);if(type==0)return String(d.getFullYear());if(type==1)return d.toLocaleDateString('es',{month:'short'});if(type==2)return d.toLocaleDateString('es',{day:'numeric',month:'short'});return d.toLocaleTimeString('es',{hour:'2-digit',minute:'2-digit'});}},
   localization:{locale:'es-ES',timeFormatter:t=>fmtTime(t,CH.tf)},
   handleScale:{axisPressedMouseMove:{time:true,price:true},axisDoubleClickReset:{time:true,price:true},mouseWheel:true,pinch:true},
-  handleScroll:{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:!!CH.opt.free},kineticScroll:{mouse:true,touch:true}});
+  handleScroll:{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:!!CH.opt.free},kineticScroll:{mouse:false,touch:true}});
  chart.timeScale().subscribeVisibleLogicalRangeChange(saveView);
  const base={lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false};
  /* panel 0: precio */
@@ -86,8 +86,8 @@ function allScales(){return [S.c,S.vo,S.sq,S.adx,S.en,S.kM,S.rsi].map(x=>x.price
 function applyFree(){try{chart.applyOptions({handleScroll:{vertTouchDrag:!!CH.opt.free,pressedMouseMove:true}});if(CH.opt.free)S.c.priceScale().applyOptions({autoScale:false});}catch(e){}}
 function autoAll(){try{allScales().forEach(p=>p.applyOptions({autoScale:true}));}catch(e){}freed=false;autoBtn();fitRecent();}
 let svT=null,applying=false;
-function saveView(lr){if(applying||!lr||!chart)return;clearTimeout(svT);svT=setTimeout(()=>{try{const K=cur();if(!K)return;const bs=chart.timeScale().options().barSpacing;const ro=Math.round((lr.to-(K.N-1))*10)/10;VIEW={bs,ro:Math.max(-50,Math.min(400,ro))};ls.set('fr_view',VIEW);}catch(e){}},250);}
-function fitRecent(){const K=cur();if(!K||!chart)return;applying=true;setTimeout(()=>{try{const w=$('lw').clientWidth,n=Math.max(10,w/VIEW.bs);chart.timeScale().applyOptions({barSpacing:VIEW.bs});chart.timeScale().setVisibleLogicalRange({from:K.N-1+VIEW.ro-n,to:K.N-1+VIEW.ro});S.c.priceScale().applyOptions({autoScale:true});autoBtn();}catch(e){}setTimeout(()=>{applying=false;},120);},60);}
+function saveView(lr){if(applying||!lr||!chart)return;clearTimeout(svT);svT=setTimeout(()=>{try{const K=cur();if(!K)return;const bs=chart.timeScale().options().barSpacing;const n=$('lw').clientWidth/bs,ro=Math.round((lr.to-(K.N-1))*10)/10;VIEW={bs,ro:Math.max(2,Math.min(n*0.6,ro))};ls.set('fr_view',VIEW);}catch(e){}},250);}
+function fitRecent(){const K=cur();if(!K||!chart)return;applying=true;setTimeout(()=>{try{const w=$('lw').clientWidth,n=Math.max(10,w/VIEW.bs),ro=Math.max(2,Math.min(n*0.6,VIEW.ro));chart.timeScale().applyOptions({barSpacing:VIEW.bs});chart.timeScale().setVisibleLogicalRange({from:K.N-1+ro-n,to:K.N-1+ro});S.c.priceScale().applyOptions({autoScale:true});autoBtn();}catch(e){}setTimeout(()=>{applying=false;},120);},60);}
 const cur=()=>APP.get(CH.a,CH.tf);
 /* ---------- datos al gráfico ---------- */
 const FCOLA=['rgba(143,122,168,0)','rgba(122,162,255,.10)','rgba(94,230,168,.10)','rgba(255,200,87,.11)','rgba(255,107,133,.11)'];
