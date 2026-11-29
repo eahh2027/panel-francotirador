@@ -44,7 +44,7 @@ ES = {
  'FOMC Meeting Minutes': 'Minutas de la Fed', 'JOLTS Job Openings': 'Vacantes JOLTS',
  'ISM Manufacturing PMI': 'ISM manufacturero', 'ISM Services PMI': 'ISM servicios',
  'Core PCE Price Index m/m': 'PCE subyacente', 'Advance GDP q/q': 'PIB adelantado', 'Retail Sales m/m': 'Ventas minoristas',
- 'Core Retail Sales m/m': 'Ventas minoristas subyacentes', 'Unemployment Claims': 'Solicitudes de desempleo',
+ 'Core Retail Sales m/m': 'Ventas minoristas subyacentes', 'Unemployment Claims': 'Solicitudes de desempleo', 'Average Hourly Earnings m/m': 'Salario por hora (mensual)', 'Final GDP q/q': 'PIB final', 'Prelim GDP q/q': 'PIB preliminar', 'Core PCE Price Index y/y': 'PCE subyacente (anual)', 'CB Consumer Confidence': 'Confianza del consumidor (CB)',
  'ADP Non-Farm Employment Change': 'Empleo privado ADP', 'Prelim UoM Consumer Sentiment': 'Confianza del consumidor (Michigan)',
 }
 
