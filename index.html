@@ -163,6 +163,14 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
 .autobtn{position:absolute;right:6px;bottom:6px;z-index:3;width:30px;height:26px;border-radius:6px;border:1px solid var(--line);background:#2a1a31;color:var(--mut);font:600 12px/1 Inter,sans-serif;cursor:pointer}
 .autobtn.off{background:#ffc857;color:#1a0f1f;border-color:#ffc857}
 @media(max-width:600px){.lgd{font-size:11px;max-width:calc(100% - 70px)}}
+.zbtns{position:absolute;right:6px;bottom:6px;z-index:3;display:flex;gap:4px}
+.zbtns button{height:28px;min-width:34px;border-radius:6px;border:1px solid var(--line);background:#2a1a31;color:var(--ink);font:600 12px/1 Inter,sans-serif;cursor:pointer}
+.zbtns .autobtn{position:static;width:30px;color:var(--mut)}.zbtns .autobtn.off{background:#ffc857;color:#1a0f1f;border-color:#ffc857}
+.zones{display:grid;gap:6px;margin:8px 0}.zones h3{font:500 15px/1.3 Inter,sans-serif;margin:4px 0 2px}
+.zn{border-radius:10px;padding:8px 12px;border:1px solid var(--line);background:var(--panel)}
+.zn b{display:block;font-size:14px}.zn span{display:block;font-size:13px;color:var(--ink)}.zn small{display:block;font-size:12px;color:var(--mut);margin-top:2px}
+.zn.l{border-left:4px solid var(--long)}.zn.s{border-left:4px solid var(--short)}.zn.contra{opacity:.8}
+.zn.now{font-size:13px;color:var(--mut);padding:4px 12px;border-style:dashed}.zn.now b{display:inline}
 </style>
 </head>
 <body>
@@ -205,11 +213,12 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
  <details class="semw" open><summary>Semáforo por temporalidad <span class="foot">toca una fila para abrirla</span></summary><div class="sem" id="ch-sem"></div></details>
  <div class="pills" id="ch-ltf" aria-label="Temporalidad de entrada"></div>
  <div id="ch-fut"></div>
+ <div class="zones" id="ch-zones" aria-live="polite"></div>
  <div class="ch-card" id="ch-card" aria-live="polite"></div>
  <div class="pills tools" id="ch-tools" aria-label="Herramientas"></div>
  <p class="hint" id="ch-hint"></p>
  <div class="pills" id="ch-panes" aria-label="Tamaño de paneles"></div>
- <div class="lwbox"><div class="lwwrap"><div id="lw" role="img" aria-label="Gráfico de velas con la línea Francotirador, volumen, ADX y Squeeze, volatilidad, Koncorde y RSI"></div><div class="lgd" id="ch-lgd" aria-live="off"></div><button type="button" class="autobtn" id="ch-autobtn" aria-label="Ajuste automático de la escala">A</button></div><nav class="tfside" id="ch-tfside" aria-label="Cambiar temporalidad"></nav></div>
+ <div class="lwbox"><div class="lwwrap"><div id="lw" role="img" aria-label="Gráfico de velas con la línea Francotirador, volumen, ADX y Squeeze, volatilidad, Koncorde y RSI"></div><div class="lgd" id="ch-lgd" aria-live="off"></div><div class="zbtns"><button type="button" id="ch-zout" aria-label="Velas más pequeñas">🔍−</button><button type="button" id="ch-zin" aria-label="Velas más grandes">🔍+</button><button type="button" class="autobtn" id="ch-autobtn" aria-label="Ajuste automático de la escala">A</button></div></div><nav class="tfside" id="ch-tfside" aria-label="Cambiar temporalidad"></nav></div>
  <div class="pills" id="ch-opt" aria-label="Indicadores visibles" style="margin-top:10px"></div>
  <div class="chlinks"><a class="go" id="ch-tv" href="#" target="_blank" rel="noopener">Abrir en TradingView</a><span class="foot">Gráfico: TradingView Lightweight Charts™</span></div>
  <div class="cols" style="margin-top:22px">
@@ -227,6 +236,7 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
   <dt>Moverte como en TradingView</dt><dd>Pellizca o usa la rueda del mouse para el zoom en el tiempo. Arrastra el eje derecho de cualquier panel (precio, volumen, Squeeze, volatilidad, Koncorde o RSI) para estirarlo o comprimirlo por separado; doble toque en ese eje lo reajusta. Con el mouse arrastras el gráfico en cualquier dirección; puedes dejar la última vela a mitad del gráfico, con espacio libre a la derecha. El zoom y la posición se recuerdan al cambiar de temporalidad o de mercado. En el celular, ↕ Mover libre permite arrastrar también hacia arriba y abajo. Con los botones de Tamaño de paneles agrandas o achicas cada panel (normal → grande → muy grande → chico), o arrastras la separación entre paneles. ⟲ Auto devuelve todo al ajuste automático.</dd>
   <dt>Semáforo</dt><dd>Cada fila es una temporalidad: 🎯 línea, Squeeze, ADX, RSI, Koncorde y energía (⚡ amarillo si la volatilidad pasa de 50%). Verde a favor de subir y rojo a favor de bajar (en la USDT.D al revés). ⚡⚡ significa sincronía perfecta: los 5 indicadores de dirección alineados y con energía.</dd>
   <dt>Sincronía, entrada y salida</dt><dd>En 4h, diario y semanal: ⚡ SINCRONÍA cuando los 6 indicadores se alinean. Desde ahí se busca la 🎯 ENTRADA en la temporalidad chica que elijas (1m a 30m), cuando su línea cambia a favor. 🚪 SALIDA cuando la temporalidad grande se da vuelta, entra en agotamiento o el Koncorde se cruza en contra.</dd>
+  <dt>Zonas de entrada</dt><dd>Cajas verdes (compra) debajo del precio y rojas (venta) encima, donde coinciden varios niveles: soportes y resistencias, 🎯 línea, EMA 21/50/200, líneas de patrón y barridas bajo mínimos o sobre máximos. Cada zona trae stop (línea punteada ámbar), objetivo y R:R. Si va contra la tendencia mayor se ve más tenue y dice «contra». La entrada se confirma cuando la 🎯 de tu temporalidad de entrada cambia a favor dentro de la zona.</dd>
   <dt>Soportes y resistencias</dt><dd>Zonas donde el precio giró varias veces (×n es el número de toques) en la temporalidad que estás viendo. Verdes debajo del precio (soportes) y rojas encima (resistencias).</dd>
   <dt>Patrones</dt><dd>Líneas punteadas violetas por los últimos máximos y mínimos: triángulos, cuñas y canales. El nombre aparece en el eje.</dd>
   <dt>Futuros</dt><dd>Funding positivo alto significa que los largos pagan a los cortos (mercado cargado de largos). El interés abierto que sube indica dinero nuevo. La proporción de cuentas en largo ayuda a detectar trampas.</dd>
@@ -235,9 +245,9 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
  <p class="foot">Lectura automática para tu análisis, no es asesoría financiera. <a href="v1/">Versión anterior del panel</a>.</p>
 </div></section>
 <div class="toasts" id="toasts" aria-live="assertive"></div>
-<script src="js/ind.js?v=2"></script>
+<script src="js/ind.js?v=3"></script>
 <script src="https://unpkg.com/lightweight-charts@5.1.0/dist/lightweight-charts.standalone.production.js"></script>
-<script src="js/chart2.js?v=9"></script>
+<script src="js/chart2.js?v=10"></script>
 <script src="js/app.js?v=2"></script>
 </body>
 </html>
