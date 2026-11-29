@@ -114,6 +114,43 @@ button.cell{font:inherit;text-align:left;cursor:pointer;width:100%}
 .gos{display:flex;gap:6px;flex:none}
 button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size:13px;font-weight:600}
 .chlinks{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}
+.tfs{gap:5px}.tfp{min-width:46px;padding:9px 8px}.pill[disabled]{opacity:.35;cursor:not-allowed}
+.pill.sm{font-size:13px;padding:7px 10px;min-height:36px}.tools .pill{font-size:13px;padding:8px 10px}
+#ch-ltf{align-items:center}#ch-ltf span{font-size:13px;color:var(--mut);margin-right:4px}
+.hint{font-size:13px;color:var(--mut);margin:2px 0 8px}
+#lw{width:100%;height:760px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.sigs{display:grid;gap:8px;margin:6px 0 10px}
+.sig{border-radius:10px;padding:10px 14px;border:1px solid var(--line);background:var(--panel)}
+.sig b{display:block;font:600 15px/1.3 Inter,sans-serif}.sig span{display:block;font-size:13px;color:var(--mut)}
+.sig.sync.l{border-color:var(--long)}.sig.sync.s{border-color:var(--short)}
+.sig.entry.l{background:color-mix(in srgb,var(--long) 26%,var(--panel));border-color:var(--long)}.sig.entry.s{background:color-mix(in srgb,var(--short) 26%,var(--panel));border-color:var(--short)}
+.sig.entry b{font-size:17px}.sig.exit{background:color-mix(in srgb,var(--spec) 22%,var(--panel));border-color:var(--spec)}
+.sig.none b{color:var(--mut);font-weight:500}
+.semw{border:0;padding:0 0 8px}.semw summary{font:500 15px/1.3 Inter,sans-serif;min-height:38px;gap:8px}
+.sem{display:grid;gap:3px;max-width:520px}
+.sm-h,.sm-r{display:grid;grid-template-columns:44px repeat(6,28px) 40px 1fr;align-items:center;gap:4px;font-size:12px}
+.sm-h{color:var(--mut)}.sm-h span{text-align:center}.sm-h span:first-child{text-align:left}
+.sm-r{background:var(--panel);border:1px solid transparent;border-radius:8px;padding:5px 8px;color:var(--ink);font:inherit;font-size:12px;cursor:pointer;text-align:left;min-height:34px}
+.sm-r.on{border-color:var(--ink)}.sm-r.pg{background:color-mix(in srgb,var(--long) 22%,var(--panel))}.sm-r.pr{background:color-mix(in srgb,var(--short) 22%,var(--panel))}
+.sm-r.dim{opacity:.5;cursor:default}.sm-r b{font-weight:600}.sm-msg{grid-column:2/-1;color:var(--mut)}
+.sd{width:12px;height:12px;border-radius:50%;justify-self:center;background:#4a3552}.sd.g{background:var(--long)}.sd.r{background:var(--short)}.sd.y{background:var(--spec)}
+.sm-f{font-weight:600;text-align:center}.sm-s{text-align:right;color:var(--mut)}
+.fut{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0}
+.fut div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.fut span{display:block;font-size:12px;color:var(--mut)}.fut b{display:block;font:500 18px/1.2 "Inter Tight",sans-serif}.fut small{font-size:12px;color:var(--mut)}
+.fut-r{font-size:13px;color:var(--mut);margin:4px 0 0}
+.arow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.arow input{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:9px 10px;font:inherit;width:130px;min-height:40px}
+.err{color:var(--short);font-size:13px;margin:0 0 6px;min-height:1em}
+#ch-list ul,.log{list-style:none;margin:0;padding:0}
+#ch-list li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.x{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;min-width:40px;min-height:36px;cursor:pointer}
+.log li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}.log time{display:block;font-size:12px;color:var(--dusk)}.log span{display:block;font-size:13px;color:var(--mut)}
+.toasts{position:fixed;right:12px;bottom:12px;display:grid;gap:8px;z-index:50;max-width:min(360px,calc(100vw - 24px))}
+.toast{background:#2a1a31;border:1px solid var(--line);border-left:4px solid var(--dusk);border-radius:10px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:opacity .5s;cursor:pointer}
+.toast.ok{border-left-color:var(--long)}.toast.exit{border-left-color:var(--spec)}.toast.alert{border-left-color:#00f0ff}.toast.out{opacity:0}
+.toast b{display:block;font-size:14px}.toast span{font-size:13px;color:var(--mut)}
+@media(max-width:600px){#lw{height:700px}.fut b{font-size:15px}.sm-h,.sm-r{grid-template-columns:38px repeat(6,24px) 32px 1fr}}
 </style>
 </head>
 <body>
@@ -150,25 +187,44 @@ button.go{background:none;color:var(--ink);cursor:pointer;font:inherit;font-size
 </div></section>
 </div>
 <section id="v-chart" class="band" hidden><div class="wrap">
- <h2>Gráfico con tus indicadores</h2>
  <div class="pills" id="ch-as" aria-label="Mercado"></div>
- <div class="pills" id="ch-tf" aria-label="Temporalidad"></div>
+ <div class="pills tfs" id="ch-tf" aria-label="Temporalidad"></div>
+ <div class="sigs" id="ch-sig" aria-live="polite"></div>
+ <details class="semw" open><summary>Semáforo por temporalidad <span class="foot">toca una fila para abrirla</span></summary><div class="sem" id="ch-sem"></div></details>
+ <div class="pills" id="ch-ltf" aria-label="Temporalidad de entrada"></div>
+ <div id="ch-fut"></div>
  <div class="ch-card" id="ch-card" aria-live="polite"></div>
- <div id="ch-wrap"><canvas id="ch-cv" role="img" aria-label="Velas con la línea Francotirador, ADX y Squeeze, volatilidad, Koncorde y RSI"></canvas></div>
- <div class="chlinks"><a class="go" id="ch-tv" href="#" target="_blank" rel="noopener">Abrir en TradingView</a><div class="zoom" style="margin:0"><span>Velas</span><button type="button" class="pill" data-zoom="-" aria-label="Ver más velas">−</button><button type="button" class="pill" data-zoom="+" aria-label="Ver menos velas">+</button></div></div>
- <details><summary>Cómo leer el gráfico</summary>
+ <div class="pills tools" id="ch-tools" aria-label="Herramientas"></div>
+ <p class="hint" id="ch-hint"></p>
+ <div id="lw" role="img" aria-label="Gráfico de velas con la línea Francotirador, volumen, ADX y Squeeze, volatilidad, Koncorde y RSI"></div>
+ <div class="pills" id="ch-opt" aria-label="Indicadores visibles" style="margin-top:10px"></div>
+ <div class="chlinks"><a class="go" id="ch-tv" href="#" target="_blank" rel="noopener">Abrir en TradingView</a><span class="foot">Gráfico: TradingView Lightweight Charts™</span></div>
+ <div class="cols" style="margin-top:22px">
+  <div><h2>Alertas y dibujos</h2>
+   <div class="arow"><button type="button" class="pill" id="ch-sound">🔕 Activar avisos</button><button type="button" class="pill" id="ch-sigtoggle">Avisos de señales: sí</button></div>
+   <div class="arow"><label for="ch-aprice" class="foot">Alerta por precio</label><input id="ch-aprice" inputmode="decimal" placeholder="60000"><button type="button" class="pill" id="ch-addalert">Crear alerta</button></div>
+   <p class="err" id="ch-aerr" role="alert"></p>
+   <div id="ch-list"></div>
+   <p class="foot">Las alertas son ilimitadas y suenan mientras esta página esté abierta. En el celular, deja la pantalla encendida. Quedan guardadas en este dispositivo.</p>
+  </div>
+  <div><h2>Últimos avisos</h2><ul class="log" id="ch-log"></ul></div>
+ </div>
+ <details><summary>Cómo leer y usar el gráfico</summary>
  <dl>
-  <dt>Fases 1 a 4</dt><dd>1 Compresión (volatilidad baja, prepárate) → 2 Ignición (la volatilidad cruza 50%, zona de entrada) → 3 Tendencia plena (volatilidad al máximo, mantén) → 4 Agotamiento (la volatilidad y el ADX giran desde arriba, toma ganancias). El fondo del precio se tiñe con el color de la fase.</dd>
-  <dt>🎯 Línea y triángulos</dt><dd>Verde debajo del precio es alcista; roja encima, bajista. Los triángulos marcan cada cambio. En la USDT.D los colores están invertidos.</dd>
-  <dt>ADX + Squeeze</dt><dd>Barras verde claro u oscuro: impulso alcista ganando o perdiendo fuerza; rojo u oscuro: bajista. Puntos negros en el cero: compresión; azules: compresión liberada. Línea blanca: ADX, con fuerza por encima de 23.</dd>
-  <dt>Volatilidad</dt><dd>Termómetro de azul (frío) a rojo (caliente). Por encima de 50% hay energía. Las franjas rojas marcan volatilidad extrema, que suele coincidir con el clímax del impulso.</dd>
-  <dt>Koncorde</dt><dd>Amarillo: la tendencia (RSI, MFI, Bollinger y Estocástico). Línea verde: su media de 15 velas. "▼ sale": la verde queda por encima del amarillo, posible caída. "▲ entra": el amarillo vuelve a cubrirla, posible subida. Manos grandes muestra las barras azules del dinero institucional.</dd>
-  <dt>RSI</dt><dd>Cian en sobreventa (30) y cian intenso en 20 o menos; magenta en sobrecompra (70) y magenta intenso en 80 o más. ◆ div↑ y ◆ div↓ marcan divergencias.</dd>
-  <dt>Cómo usarlo</dt><dd>Toca una vela para ver su lectura en la tarjeta. Desliza hacia los lados para ver velas anteriores y usa − / + para ver más o menos velas. La última vela se mueve en vivo.</dd>
+  <dt>Moverte como en TradingView</dt><dd>Pellizca o usa la rueda del mouse para el zoom, arrastra para moverte, arrastra el eje de precios para estirar o comprimir las velas y toca dos veces el eje para reajustar. Puedes arrastrar la separación entre paneles para cambiar su tamaño.</dd>
+  <dt>Semáforo</dt><dd>Cada fila es una temporalidad: 🎯 línea, Squeeze, ADX, RSI, Koncorde y energía (⚡ amarillo si la volatilidad pasa de 50%). Verde a favor de subir y rojo a favor de bajar (en la USDT.D al revés). ⚡⚡ significa sincronía perfecta: los 5 indicadores de dirección alineados y con energía.</dd>
+  <dt>Sincronía, entrada y salida</dt><dd>En 4h, diario y semanal: ⚡ SINCRONÍA cuando los 6 indicadores se alinean. Desde ahí se busca la 🎯 ENTRADA en la temporalidad chica que elijas (1m a 30m), cuando su línea cambia a favor. 🚪 SALIDA cuando la temporalidad grande se da vuelta, entra en agotamiento o el Koncorde se cruza en contra.</dd>
+  <dt>Soportes y resistencias</dt><dd>Zonas donde el precio giró varias veces (×n es el número de toques) en la temporalidad que estás viendo. Verdes debajo del precio (soportes) y rojas encima (resistencias).</dd>
+  <dt>Patrones</dt><dd>Líneas punteadas violetas por los últimos máximos y mínimos: triángulos, cuñas y canales. El nombre aparece en el eje.</dd>
+  <dt>Futuros</dt><dd>Funding positivo alto significa que los largos pagan a los cortos (mercado cargado de largos). El interés abierto que sube indica dinero nuevo. La proporción de cuentas en largo ayuda a detectar trampas.</dd>
+  <dt>Marcas</dt><dd>Triángulos: cambio de la 🎯 línea. div↑ / div↓: divergencias RSI. 🦈: barrida recuperada. Fondo de color: fase del ciclo (1 azul, 2 verde, 3 ámbar, 4 rojo). Volumen ámbar: más del doble del promedio.</dd>
  </dl></details>
- <p class="foot">Lectura automática para tu análisis, no es asesoría financiera.</p>
+ <p class="foot">Lectura automática para tu análisis, no es asesoría financiera. <a href="v1/">Versión anterior del panel</a>.</p>
 </div></section>
+<div class="toasts" id="toasts" aria-live="assertive"></div>
 <script src="js/ind.js"></script>
+<script src="https://unpkg.com/lightweight-charts@5.1.0/dist/lightweight-charts.standalone.production.js"></script>
+<script src="js/chart2.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
