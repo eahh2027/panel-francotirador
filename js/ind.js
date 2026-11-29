@@ -135,5 +135,29 @@ function pattern(K){
  const c=K.c[N-1],brk=c>up(N-1)?1:(c<lo(N-1)?-1:0);
  return {name,upper:[[h1,K.h[h1]],[N-1,up(N-1)]],lower:[[l1,K.l[l1]],[N-1,lo(N-1)]],upNow:up(N-1),loNow:lo(N-1),brk};
 }
-G.FR={calc,syncAt,syncEvents,levels,pattern};
+/* zonas de entrada por confluencia */
+function zones(K,bias){
+ const N=K.N,c=K.c[N-1],atr=K.atr[N-1]||Math.abs(K.h[N-1]-K.l[N-1])||c*0.005;
+ const C=[];const add=(lo,hi,w,why,side)=>{if(!isFinite(lo)||!isFinite(hi))return;C.push({lo:Math.min(lo,hi),hi:Math.max(lo,hi),w,why:[why],side});};
+ levels(K).forEach(g=>add(g.lo,g.hi,1+g.n*0.6,(g.type=='R'?'resistencia':'soporte')+' ×'+g.n,g.mid>c?-1:1));
+ const ln=K.LN[N-1];if(ln!=null){add(ln-atr*0.2,ln+atr*0.2,2,'🎯 línea',ln>c?-1:1);}
+ [['e21',1,'EMA 21'],['e50',1.2,'EMA 50'],['e200',1.6,'EMA 200']].forEach(([k,w,n])=>{const v=K[k][N-1];if(v!=null)add(v-atr*0.15,v+atr*0.15,w,n,v>c?-1:1);});
+ const pt=pattern(K);if(pt){add(pt.loNow-atr*0.2,pt.loNow+atr*0.2,1.5,'base del '+pt.name.toLowerCase(),pt.loNow>c?-1:1);add(pt.upNow-atr*0.2,pt.upNow+atr*0.2,1.5,'techo del '+pt.name.toLowerCase(),pt.upNow>c?-1:1);}
+ const k=5;let sl=null,sh=null;for(let i=N-1-k;i>=Math.max(k,N-150);i--){let H=true,L=true;for(let j=i-k;j<=Math.min(N-1,i+k);j++){if(j==i)continue;if(K.h[j]>=K.h[i])H=false;if(K.l[j]<=K.l[i])L=false;}if(L&&sl==null&&K.l[i]<c)sl=K.l[i];if(H&&sh==null&&K.h[i]>c)sh=K.h[i];if(sl!=null&&sh!=null)break;}
+ if(sl!=null)add(sl-atr*0.35,sl,1.5,'barrida bajo el último mínimo 🦈',1);
+ if(sh!=null)add(sh,sh+atr*0.35,1.5,'barrida sobre el último máximo 🦈',-1);
+ const out={L:[],S:[]};
+ [1,-1].forEach(side=>{
+  const cand=C.filter(z=>z.side==side&&(side==1?z.hi<c-atr*0.1:z.lo>c+atr*0.1)&&Math.abs((z.lo+z.hi)/2-c)<atr*8).sort((a,b)=>a.lo-b.lo);
+  const G=[];cand.forEach(z=>{const g=G[G.length-1];if(g&&z.lo-g.hi<=atr*0.45&&Math.max(g.hi,z.hi)-Math.min(g.lo,z.lo)<=atr*1.6){g.lo=Math.min(g.lo,z.lo);g.hi=Math.max(g.hi,z.hi);g.w+=z.w;g.why=g.why.concat(z.why);}else G.push({lo:z.lo,hi:z.hi,w:z.w,why:z.why.slice()});});
+  G.forEach(g=>{g.mid=(g.lo+g.hi)/2;g.dist=Math.abs(g.mid-c)/atr;g.score=g.w-g.dist*0.15;});
+  const top=G.filter(g=>g.w>=2).sort((a,b)=>b.score-a.score).slice(0,2).sort((a,b)=>side==1?b.mid-a.mid:a.mid-b.mid);
+  top.forEach((g,i)=>{g.side=side;g.n=i+1;g.stop=side==1?g.lo-atr*0.6:g.hi+atr*0.6;g.fav=bias==0?null:bias==side;g.why=[...new Set(g.why)];});
+  out[side==1?'L':'S']=top;});
+ const tg=(z,opp)=>{const T=opp.map(o=>z.side==1?o.lo:o.hi).filter(v=>z.side==1?v>z.mid:v<z.mid);const ext=z.side==1?[c+atr*3]:[c-atr*3];const ts=T.length?T:ext;return ts.slice(0,2);};
+ out.L.forEach(z=>{z.t=tg(z,out.S);z.rr=(z.t[0]-z.mid)/Math.max(1e-9,z.mid-z.stop);});
+ out.S.forEach(z=>{z.t=tg(z,out.L);z.rr=(z.mid-z.t[0])/Math.max(1e-9,z.stop-z.mid);});
+ out.atr=atr;out.c=c;return out;
+}
+G.FR={calc,syncAt,syncEvents,levels,pattern,zones};
 })(window);
