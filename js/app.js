@@ -112,7 +112,7 @@ function renderBoard(){
    (K?'<button type="button" class="ph" data-open="'+a.key+'" data-otf="1D"><i style="background:'+FCOL[f]+'"></i>Diario: fase '+f+' · '+FN[f]+' <u>Ver gráfico</u></button>':'')+'</div>'+
    TFS.map(([tf])=>cell(a,tf)).join('')+'<div class="ver '+vv.c+'"><b>'+esc(vv.b)+'</b><span>'+esc(vv.s)+'</span></div></div>';
  });
- $('board').innerHTML=html;
+ if($('board').__h!==html){$('board').innerHTML=html;$('board').__h=html;}
  const al=[];
  ASSETS.forEach(a=>TFS.forEach(([tf])=>{const x=S(a.key,tf);if(!x)return;const n=(a.inv?'USDT.D':a.key)+' '+TFN[tf],hi=tf=='1D'||tf=='1W'?3:2;
   const inv=s=>a.inv?s+(s.includes('alcista')?' (a favor de cortos en cripto)':' (a favor de largos en cripto)'):s;
@@ -125,7 +125,8 @@ function renderBoard(){
   if((tf=='240'||tf=='1D')&&x.shDn&&!a.inv)al.push({p:1,c:'var(--short)',b:'🦈 Barrida arriba en '+n,s:'Posible trampa para compradores',a,tf});
  }));
  al.sort((x,y)=>y.p-x.p);
- $('alerts').innerHTML=al.length?al.slice(0,10).map(x=>'<div class="alert"><span class="ic" style="background:'+x.c+'"></span><div class="t"><b>'+esc(x.b)+'</b><span>'+esc(x.s)+'</span></div><span class="gos"><button type="button" class="go" data-open="'+x.a.key+'" data-otf="'+x.tf+'">Ver</button><a class="go" href="'+esc(tvURL(x.a.tv,x.tf))+'" target="_blank" rel="noopener">TradingView</a></span></div>').join(''):'<p class="foot">Sin divergencias ni barridas nuevas en este momento.</p>';
+ const ah=al.length?al.slice(0,10).map(x=>'<div class="alert"><span class="ic" style="background:'+x.c+'"></span><div class="t"><b>'+esc(x.b)+'</b><span>'+esc(x.s)+'</span></div><span class="gos"><button type="button" class="go" data-open="'+x.a.key+'" data-otf="'+x.tf+'">Ver</button><a class="go" href="'+esc(tvURL(x.a.tv,x.tf))+'" target="_blank" rel="noopener">TradingView</a></span></div>').join(''):'<p class="foot">Sin divergencias ni barridas nuevas en este momento.</p>';
+ if($('alerts').__h!==ah){$('alerts').innerHTML=ah;$('alerts').__h=ah;}
 }
 function renderFeed(){
  const today=new Date();today.setHours(0,0,0,0);let ch='',last='';
