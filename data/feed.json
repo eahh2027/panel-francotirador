@@ -1,0 +1,77 @@
+{
+ "updated": "2026-11-29T19:30:00Z",
+ "news": [
+  {
+   "tag": "Fed",
+   "d": "2026-11",
+   "title": "El mercado espera otra subida de tasas el 9 de diciembre",
+   "text": "Los futuros dan entre 72% y 89% a una subida de 0.25 puntos. Tasas más altas suelen pesar sobre cripto y tecnológicas.",
+   "src": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+  },
+  {
+   "tag": "ETH",
+   "d": "2026-11-26",
+   "title": "Salidas de los ETF de Ethereum: 1,230 millones en noviembre",
+   "text": "Nueve sesiones seguidas de retiros y prima de Coinbase negativa: los compradores de EE. UU. no entran.",
+   "src": "https://invezz.com/news/2026/11/26/ethereum-price-is-rising-so-why-is-wall-street-running-for-the-exits/"
+  },
+  {
+   "tag": "SOL",
+   "d": "2026-11-28",
+   "title": "Los ETF de Solana aguantan mejor",
+   "text": "Unos 1,020 millones en ETF de SOL, con una salida de solo 4 millones la semana del 23 de noviembre.",
+   "src": "https://247wallst.com/investing/cryptocurrency/2026/11/28/is-solana-a-good-investment-after-falling-44-this-year/"
+  },
+  {
+   "tag": "BTC",
+   "d": "2026-11-24",
+   "title": "Bitcoin perdió los 60,000 el 24 de noviembre",
+   "text": "Coincidió con otro día de salidas en los ETF de Ether.",
+   "src": "https://coincentral.com/ethereum-eth-price-slips-below-1700-as-etf-outflows-reach-six-straight-sessions"
+  }
+ ],
+ "calendar": [
+  {
+   "iso": "2026-11-29T18:00:00-05:00",
+   "title": "Abre el CME (futuros de BTC y ETH)",
+   "imp": 2,
+   "note": "Suelen salir barridas rápidas en cripto al abrir.",
+   "src": ""
+  },
+  {
+   "iso": "2026-12-01T10:00:00-05:00",
+   "title": "Vacantes de empleo JOLTS (octubre)",
+   "imp": 2,
+   "note": "Pista del mercado laboral antes del viernes.",
+   "src": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+   "iso": "2026-12-04T08:30:00-05:00",
+   "title": "Informe de empleo de noviembre (nóminas)",
+   "imp": 3,
+   "note": "Mueve fuerte al dólar, la bolsa y cripto.",
+   "src": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+   "iso": "2026-12-09T14:00:00-05:00",
+   "title": "Decisión de tasas de la Fed (reunión 8–9 dic)",
+   "imp": 4,
+   "note": "Conferencia de Warsh 30 minutos después. El mercado da entre 72% y 89% a una subida de 0.25.",
+   "src": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+  },
+  {
+   "iso": "2026-12-10T08:30:00-05:00",
+   "title": "Inflación CPI de noviembre",
+   "imp": 4,
+   "note": "Sale un día después de la Fed.",
+   "src": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+   "iso": "2026-12-15T08:30:00-05:00",
+   "title": "Precios al productor PPI de noviembre",
+   "imp": 2,
+   "note": "",
+   "src": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  }
+ ]
+}
