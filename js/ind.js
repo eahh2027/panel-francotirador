@@ -148,7 +148,7 @@ function zones(K,bias){
  if(sh!=null)add(sh,sh+atr*0.35,1.5,'barrida sobre el último máximo 🦈',-1);
  const out={L:[],S:[]};
  [1,-1].forEach(side=>{
-  const cand=C.filter(z=>z.side==side&&(side==1?z.hi<c-atr*0.1:z.lo>c+atr*0.1)&&Math.abs((z.lo+z.hi)/2-c)<atr*8).sort((a,b)=>a.lo-b.lo);
+  const cand=C.filter(z=>(side==1?(z.lo<c&&z.hi<c+atr*0.3):(z.hi>c&&z.lo>c-atr*0.3))&&Math.abs((z.lo+z.hi)/2-c)<atr*8).sort((a,b)=>a.lo-b.lo);
   const G=[];cand.forEach(z=>{const g=G[G.length-1];if(g&&z.lo-g.hi<=atr*0.45&&Math.max(g.hi,z.hi)-Math.min(g.lo,z.lo)<=atr*1.6){g.lo=Math.min(g.lo,z.lo);g.hi=Math.max(g.hi,z.hi);g.w+=z.w;g.why=g.why.concat(z.why);}else G.push({lo:z.lo,hi:z.hi,w:z.w,why:z.why.slice()});});
   G.forEach(g=>{g.mid=(g.lo+g.hi)/2;g.dist=Math.abs(g.mid-c)/atr;g.score=g.w-g.dist*0.15;});
   const top=G.filter(g=>g.w>=2).sort((a,b)=>b.score-a.score).slice(0,2).sort((a,b)=>side==1?b.mid-a.mid:a.mid-b.mid);
