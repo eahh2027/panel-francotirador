@@ -76,7 +76,64 @@ function calc(B){
  let shUp=0,shDn=0;for(let i=N-5;i<N;i++){if(i<21)continue;const lo=loN(l,20,i-1),hi=hiN(h,20,i-1);if(l[i]<lo&&c[i]>lo)shUp=1;if(h[i]>hi&&c[i]<hi)shDn=1;}
  let flipAgo=null;for(let i=N-1;i>0;i--){if(D[i]!=D[i-1]){flipAgo=N-1-i;break;}}
  const sum={close:c[N-1],chg:Math.round(10000*(c[N-1]-c[N-2])/c[N-2])/100,line:D[N-1],lineLvl:LN[N-1],flipAgo,votes:SC[N-1],rsi:r[N-1],struct:sdir,divUpAgo,divDnAgo,shUp,shDn,phase:F[N-1],phaseDir:FD[N-1],time:B[N-1][0]};
- return {N,h,l,c,o:B.map(b=>b[1]),t:B.map(b=>b[0]),adx,mom,sqz,r,D,LN,SC,vol,mar,med,azul,F,FD,div,shark,sum};
+ const vm=sma(v,20);const hv=v.map((x,i)=>vm[i]!=null&&x>2*vm[i]);
+ const e21=ema(c,21),e50=ema(c,50),e200=ema(c,200);
+ return {N,h,l,c,v,hv,o:B.map(b=>b[1]),t:B.map(b=>b[0]),adx,dip,dim,atr,mom,sqz,r,D,LN,SC,vol,mar,med,azul,F,FD,div,shark,sum,e21,e50,e200};
 }
-G.FR={calc};
+
+/* ---- sincronía de los 6 indicadores en una vela ---- */
+function syncAt(K,i){
+ if(i<1||K.mom[i]==null||K.mar[i]==null||K.med[i]==null||K.r[i]==null||K.adx[i]==null)return null;
+ const it={line:K.D[i]||0,sq:K.mom[i]>0?1:-1,adx:K.adx[i]>20?(K.dip[i]>K.dim[i]?1:-1):0,rsi:K.r[i]>50?1:-1,ko:K.mar[i]>=K.med[i]?1:-1,en:K.vol[i]!=null&&K.vol[i]>=50?1:0};
+ const dirs=[it.line,it.sq,it.adx,it.rsi,it.ko];const up=dirs.filter(x=>x==1).length,dn=dirs.filter(x=>x==-1).length;
+ const dir=up>dn?1:(dn>up?-1:0),n=Math.max(up,dn);
+ return {it,dir,n,perfect:n==5&&it.en==1,full:n==5};
+}
+/* recorre la historia: inicio de sincronía perfecta y salidas */
+function syncEvents(K){
+ const ev=[];let act=0,since=-1,cool=false;
+ for(let i=30;i<K.N;i++){const s=syncAt(K,i);if(!s)continue;
+  if(act==0){if(cool){if(!s.perfect)cool=false;}else if(s.perfect){act=s.dir;since=i;ev.push({i,type:'start',dir:act});}}
+  else{let why=null;
+   if(K.D[i]==-act)why='la 🎯 línea se dio vuelta';
+   else if(K.F[i]==4&&K.F[i-1]!=4)why='entró en agotamiento (fase 4)';
+   else if(act==1&&K.mar[i]<K.med[i]&&K.mar[i-1]>=K.med[i-1])why='la verde salió del amarillo (Koncorde)';
+   else if(act==-1&&K.mar[i]>K.med[i]&&K.mar[i-1]<=K.med[i-1])why='el amarillo volvió a cubrir la verde (Koncorde)';
+   if(why){ev.push({i,type:'exit',dir:act,why});act=0;since=-1;cool=true;}}}
+ return {ev,active:act,since};
+}
+/* soportes y resistencias por pivotes agrupados */
+function levels(K,k){
+ k=k||5;const N=K.N,P=[];
+ for(let i=k;i<N-k;i++){let H=true,L=true;for(let j=i-k;j<=i+k;j++){if(j==i)continue;if(K.h[j]>=K.h[i])H=false;if(K.l[j]<=K.l[i])L=false;}if(H)P.push([K.h[i],i]);if(L)P.push([K.l[i],i]);}
+ const atr=K.atr[N-1]||((K.h[N-1]-K.l[N-1])||1),tol=atr*0.6;
+ P.sort((a,b)=>a[0]-b[0]);const G=[];
+ P.forEach(p=>{const g=G[G.length-1];if(g&&p[0]-g.hi<=tol){g.hi=p[0];g.n++;g.last=Math.max(g.last,p[1]);g.sum+=p[0];}else G.push({lo:p[0],hi:p[0],n:1,last:p[1],sum:p[0]});});
+ const c=K.c[N-1];
+ G.forEach(g=>{g.mid=g.sum/g.n;if(g.hi-g.lo<atr*0.25){g.lo=g.mid-atr*0.15;g.hi=g.mid+atr*0.15;}g.type=g.mid>c?'R':'S';g.score=g.n*2+(g.last/N);});
+ const R=G.filter(g=>g.type=='R'&&g.n>=2).sort((a,b)=>a.mid-b.mid).slice(0,6).sort((a,b)=>b.score-a.score).slice(0,3);
+ const S=G.filter(g=>g.type=='S'&&g.n>=2).sort((a,b)=>b.mid-a.mid).slice(0,6).sort((a,b)=>b.score-a.score).slice(0,3);
+ return R.concat(S);
+}
+/* patrón: líneas por los dos últimos pivotes de máximos y mínimos */
+function pattern(K){
+ const N=K.N,k=4,PH=[],PL=[];
+ for(let i=Math.max(k,N-120);i<N-k;i++){let H=true,L=true;for(let j=i-k;j<=i+k;j++){if(j==i)continue;if(K.h[j]>=K.h[i])H=false;if(K.l[j]<=K.l[i])L=false;}if(H)PH.push(i);if(L)PL.push(i);}
+ if(PH.length<2||PL.length<2)return null;
+ const h1=PH[PH.length-2],h2=PH[PH.length-1],l1=PL[PL.length-2],l2=PL[PL.length-1];
+ if(N-1-Math.max(h2,l2)>40||h2-h1<5||l2-l1<5)return null;
+ const sh=(K.h[h2]-K.h[h1])/(h2-h1),sl=(K.l[l2]-K.l[l1])/(l2-l1),atr=K.atr[N-1]||1,flat=atr*0.04;
+ const up=i=>K.h[h1]+sh*(i-h1),lo=i=>K.l[l1]+sl*(i-l1);
+ if(up(N-1)<=lo(N-1))return null;
+ let name;
+ if(sh<-flat&&sl>flat)name='Triángulo simétrico';
+ else if(Math.abs(sh)<=flat&&sl>flat)name='Triángulo ascendente';
+ else if(sh<-flat&&Math.abs(sl)<=flat)name='Triángulo descendente';
+ else if(sh>flat&&sl>flat)name=Math.abs(sh-sl)<flat*1.5?'Canal alcista':(sl>sh?'Cuña ascendente':'Canal alcista que se abre');
+ else if(sh<-flat&&sl<-flat)name=Math.abs(sh-sl)<flat*1.5?'Canal bajista':(sh<sl?'Cuña descendente':'Canal bajista que se abre');
+ else name='Rango lateral';
+ const c=K.c[N-1],brk=c>up(N-1)?1:(c<lo(N-1)?-1:0);
+ return {name,upper:[[h1,K.h[h1]],[N-1,up(N-1)]],lower:[[l1,K.l[l1]],[N-1,lo(N-1)]],upNow:up(N-1),loNow:lo(N-1),brk};
+}
+G.FR={calc,syncAt,syncEvents,levels,pattern};
 })(window);
