@@ -1,11 +1,53 @@
 {
- "updated": "2026-11-30T08:52:22Z",
+ "updated": "2026-11-30T20:12:12Z",
  "news": [
   {
    "tag": "CoinDesk",
+   "d": "30/11 17:02 UTC",
+   "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+   "text": "Localhost Research’s NAEST proposal would let users monitor funds with their spending keys offline and receive payments through reusable stealth addresses.",
+   "src": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "30/11 15:25 UTC",
+   "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+   "text": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors.",
+   "src": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "30/11 13:11 UTC",
+   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+   "text": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under…",
+   "src": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "30/11 12:37 UTC",
+   "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+   "text": "Your day-ahead look for Nov. 30, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "30/11 12:10 UTC",
+   "title": "Live updates: Bitcoin slips to $59,000, eyeing almost a 25% loss for November",
+   "text": "Stocks are in recovery mode, but interest rates are back on the rise, and the dollar continues its surge, pressuring crypto.",
+   "src": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "30/11 11:30 UTC",
+   "title": "Bitcoin on course to close worst month since June 2022",
+   "text": "Stocks continue to rebound from their plunge earlier in November, but crypto remains near its lows.",
+   "src": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+  },
+  {
+   "tag": "CoinDesk",
    "d": "30/11 04:15 UTC",
-   "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-   "text": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
+   "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
+   "text": "Bitcoin gave up most of an early climb to $60,500, while one analyst said the daily chart still shows lower highs and pointed to $58,000 as support.",
    "src": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
   },
   {
@@ -21,48 +63,6 @@
    "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
    "text": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
    "src": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "28/11 16:01 UTC",
-   "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-   "text": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
-   "src": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "28/11 13:02 UTC",
-   "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-   "text": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-   "src": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "27/11 12:16 UTC",
-   "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-   "text": "Your day-ahead look for Nov. 27, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "27/11 11:45 UTC",
-   "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-   "text": "Bitcoin (BTC) has risen 1.8% since midnight UTC to around $61,600 and is on course to end seven straight weekly losses.",
-   "src": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "27/11 11:34 UTC",
-   "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-   "text": "Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance.",
-   "src": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "27/11 11:22 UTC",
-   "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-   "text": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and banks holding bitcoin.",
-   "src": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin"
   }
  ],
  "calendar": [
@@ -70,14 +70,14 @@
    "iso": "2026-12-01T10:00:00-05:00",
    "title": "ISM manufacturero",
    "imp": 3,
-   "note": "Previsión 55.2 · Anterior 55.5",
+   "note": "Previsión 55.0 · Anterior 55.5",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
    "iso": "2026-12-01T10:00:00-05:00",
    "title": "Vacantes JOLTS",
    "imp": 3,
-   "note": "Previsión 7.49M · Anterior 7.52M",
+   "note": "Previsión 7.44M · Anterior 7.52M",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
