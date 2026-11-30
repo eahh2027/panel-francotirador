@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-29T21:35:54Z",
+ "updated": "2026-11-30T08:52:22Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "30/11 04:15 UTC",
+   "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+   "text": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
+   "src": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
+  },
   {
    "tag": "CoinDesk",
    "d": "29/11 12:43 UTC",
@@ -56,13 +63,6 @@
    "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
    "text": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and banks holding bitcoin.",
    "src": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "27/11 11:07 UTC",
-   "title": "Injective asks SEC to allow order books for tokenized stock trading",
-   "text": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to open stock trading to…",
-   "src": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading"
   }
  ],
  "calendar": [
@@ -89,7 +89,7 @@
   },
   {
    "iso": "2026-12-04T08:30:00-05:00",
-   "title": "Average Hourly Earnings m/m",
+   "title": "Salario por hora (mensual)",
    "imp": 4,
    "note": "Previsión 0.3% · Anterior 0.4%",
    "src": "https://www.forexfactory.com/calendar"
