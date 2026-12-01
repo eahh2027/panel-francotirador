@@ -1,10 +1,52 @@
 {
- "updated": "2026-12-01T09:48:19Z",
+ "updated": "2026-12-01T22:00:02Z",
  "news": [
   {
    "tag": "CoinDesk",
+   "d": "01/12 15:06 UTC",
+   "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+   "text": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
+   "src": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "01/12 12:55 UTC",
+   "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+   "text": "Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder…",
+   "src": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "01/12 12:51 UTC",
+   "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
+   "text": "The fud around AI-related cryptographic breakthroughs and forced selling of Strategy has passed for the moment, but focus now turns to the increasingly hawkish U.S. Federal…",
+   "src": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "01/12 12:29 UTC",
+   "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
+   "text": "A draft bill would give Olivier Janssens’ Destiny development its own courts, broad tax exemptions and looser environmental rules.",
+   "src": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "01/12 12:22 UTC",
+   "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+   "text": "Your day-ahead look for Dec. 1, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "01/12 11:43 UTC",
+   "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
+   "text": "Bitcoin (BTC) advanced 2.6% since midnight UTC, rebounding from an overnight low near $57,800 as leverage returns and stocks barely move.",
+   "src": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
+  },
+  {
+   "tag": "CoinDesk",
    "d": "01/12 06:35 UTC",
-   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+   "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
    "text": "Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead…",
    "src": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical"
   },
@@ -21,48 +63,6 @@
    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
    "text": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
    "src": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/11 17:02 UTC",
-   "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
-   "text": "Localhost Research’s NAEST proposal would let users monitor funds with their spending keys offline and receive payments through reusable stealth addresses.",
-   "src": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/11 15:25 UTC",
-   "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-   "text": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors.",
-   "src": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/11 13:11 UTC",
-   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-   "text": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under…",
-   "src": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/11 12:37 UTC",
-   "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
-   "text": "Your day-ahead look for Nov. 30, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/11 12:10 UTC",
-   "title": "Live updates: Bitcoin closes out November near the lows, losing nearly 25%",
-   "text": "Stocks continue in recovery mode, the Nasdaq gaining nearly 1.5% Monday and trimming its loss for the month to less than 3%.",
-   "src": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/11 11:30 UTC",
-   "title": "Bitcoin on course to close worst month since June 2022",
-   "text": "Stocks continue to rebound from their plunge earlier in November, but crypto remains near its lows.",
-   "src": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
   }
  ],
  "calendar": [
@@ -98,7 +98,7 @@
    "iso": "2026-12-04T08:30:00-05:00",
    "title": "Informe de empleo (NFP)",
    "imp": 4,
-   "note": "Previsión 94K · Anterior 165K",
+   "note": "Previsión 92K · Anterior 165K",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
