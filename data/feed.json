@@ -1,6 +1,27 @@
 {
- "updated": "2026-11-30T20:12:12Z",
+ "updated": "2026-12-01T09:48:19Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "01/12 06:35 UTC",
+   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+   "text": "Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead…",
+   "src": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "01/12 04:24 UTC",
+   "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+   "text": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations.",
+   "src": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "30/11 20:38 UTC",
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "text": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
+   "src": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
+  },
   {
    "tag": "CoinDesk",
    "d": "30/11 17:02 UTC",
@@ -32,8 +53,8 @@
   {
    "tag": "CoinDesk",
    "d": "30/11 12:10 UTC",
-   "title": "Live updates: Bitcoin slips to $59,000, eyeing almost a 25% loss for November",
-   "text": "Stocks are in recovery mode, but interest rates are back on the rise, and the dollar continues its surge, pressuring crypto.",
+   "title": "Live updates: Bitcoin closes out November near the lows, losing nearly 25%",
+   "text": "Stocks continue in recovery mode, the Nasdaq gaining nearly 1.5% Monday and trimming its loss for the month to less than 3%.",
    "src": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"
   },
   {
@@ -42,27 +63,6 @@
    "title": "Bitcoin on course to close worst month since June 2022",
    "text": "Stocks continue to rebound from their plunge earlier in November, but crypto remains near its lows.",
    "src": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/11 04:15 UTC",
-   "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
-   "text": "Bitcoin gave up most of an early climb to $60,500, while one analyst said the daily chart still shows lower highs and pointed to $58,000 as support.",
-   "src": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "29/11 12:43 UTC",
-   "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-   "text": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
-   "src": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "28/11 19:06 UTC",
-   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-   "text": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
-   "src": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
   }
  ],
  "calendar": [
@@ -98,7 +98,7 @@
    "iso": "2026-12-04T08:30:00-05:00",
    "title": "Informe de empleo (NFP)",
    "imp": 4,
-   "note": "Previsión 92K · Anterior 165K",
+   "note": "Previsión 94K · Anterior 165K",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
@@ -112,7 +112,7 @@
    "iso": "2026-12-04T10:00:00-05:00",
    "title": "Confianza del consumidor (Michigan)",
    "imp": 3,
-   "note": "Previsión 53.1 · Anterior 51.0",
+   "note": "Previsión 53.4 · Anterior 51.0",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
