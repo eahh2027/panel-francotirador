@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-02T10:39:30Z",
+ "updated": "2026-12-02T22:02:54Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "02/12 16:00 UTC",
+   "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+   "text": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder…",
+   "src": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "02/12 15:52 UTC",
+   "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+   "text": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
+   "src": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "02/12 13:09 UTC",
+   "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+   "text": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy.",
+   "src": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "02/12 12:33 UTC",
+   "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+   "text": "Your day-ahead look for Dec. 2, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "02/12 11:45 UTC",
+   "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+   "text": "A short-lived rebound shows how little follow-through buyers can muster. Spot demand keeps evaporating whenever prices clear $60,000.",
+   "src": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+  },
   {
    "tag": "CoinDesk",
    "d": "02/12 07:03 UTC",
@@ -11,7 +46,7 @@
   {
    "tag": "CoinDesk",
    "d": "02/12 05:16 UTC",
-   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+   "title": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
    "text": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
    "src": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish"
   },
@@ -28,41 +63,6 @@
    "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
    "text": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
    "src": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "01/12 15:06 UTC",
-   "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-   "text": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
-   "src": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "01/12 12:55 UTC",
-   "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-   "text": "Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder…",
-   "src": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "01/12 12:51 UTC",
-   "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
-   "text": "The fud around AI-related cryptographic breakthroughs and forced selling of Strategy has passed for the moment, but focus now turns to the increasingly hawkish U.S. Federal…",
-   "src": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "01/12 12:29 UTC",
-   "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
-   "text": "A draft bill would give Olivier Janssens’ Destiny development its own courts, broad tax exemptions and looser environmental rules.",
-   "src": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "01/12 12:22 UTC",
-   "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
-   "text": "Your day-ahead look for Dec. 1, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed"
   }
  ],
  "calendar": [
