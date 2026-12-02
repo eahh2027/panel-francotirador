@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-01T22:00:02Z",
+ "updated": "2026-12-02T10:39:30Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "02/12 07:03 UTC",
+   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+   "text": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
+   "src": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "02/12 05:16 UTC",
+   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+   "text": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
+   "src": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "02/12 04:49 UTC",
+   "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+   "text": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
+   "src": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "01/12 22:21 UTC",
+   "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+   "text": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
+   "src": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
+  },
   {
    "tag": "CoinDesk",
    "d": "01/12 15:06 UTC",
@@ -35,34 +63,6 @@
    "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
    "text": "Your day-ahead look for Dec. 1, 2026",
    "src": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "01/12 11:43 UTC",
-   "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-   "text": "Bitcoin (BTC) advanced 2.6% since midnight UTC, rebounding from an overnight low near $57,800 as leverage returns and stocks barely move.",
-   "src": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "01/12 06:35 UTC",
-   "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-   "text": "Bitcoin bounced from an overnight low near $57,800 after researchers said Claude's cryptography finding would need a quantum computer that doesn't exist. ZEC jumped 10% to lead…",
-   "src": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "01/12 04:24 UTC",
-   "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-   "text": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations.",
-   "src": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/11 20:38 UTC",
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "text": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
-   "src": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
   }
  ],
  "calendar": [
