@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-03T11:29:10Z",
+ "updated": "2026-12-03T22:49:30Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 21:42 UTC",
+   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+   "text": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
+   "src": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 17:03 UTC",
+   "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+   "text": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
+   "src": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 15:26 UTC",
+   "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+   "text": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
+   "src": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 14:32 UTC",
+   "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+   "text": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders.",
+   "src": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 12:38 UTC",
+   "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+   "text": "Your day-ahead look for Dec. 3, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 11:48 UTC",
+   "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+   "text": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
+   "src": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+  },
   {
    "tag": "CoinDesk",
    "d": "03/12 10:27 UTC",
@@ -11,7 +53,7 @@
   {
    "tag": "CoinDesk",
    "d": "03/12 10:00 UTC",
-   "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+   "title": "Live updates: Bitcoin pulls off worst levels as Bitcoin Core developers promise imminent quantum fix",
    "text": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
    "src": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
   },
@@ -21,48 +63,6 @@
    "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
    "text": "Four Satoshi-era wallets moved 200 BTC into modern SegWit addresses on Thursday, shifting the coins out of early formats vulnerable to quantum computing right after an NSA…",
    "src": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "03/12 07:28 UTC",
-   "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
-   "text": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here's what the…",
-   "src": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "03/12 06:46 UTC",
-   "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-   "text": "The Nasdaq-listed company sold at nearly double what it paid, took the money in tether's USDT and says more sales may follow.",
-   "src": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "03/12 05:45 UTC",
-   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-   "text": "Markets are once again assigning a small possibility that the Fed could hike rates by 50 basis points this month. Trump Media's loan fiasco is further souring sentiment.",
-   "src": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "03/12 05:14 UTC",
-   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-   "text": "Blockchain.com can sell or lend the coins without asking Trump Media, which would have an unsecured claim for their return if the lender failed.",
-   "src": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "02/12 16:00 UTC",
-   "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-   "text": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder…",
-   "src": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "02/12 15:52 UTC",
-   "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-   "text": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
-   "src": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba"
   }
  ],
  "calendar": [
