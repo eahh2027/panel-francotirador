@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-02T22:02:54Z",
+ "updated": "2026-12-03T11:29:10Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 10:27 UTC",
+   "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+   "text": "Prominent industry participants such as Hunter Beast and Bit Paynet said they sold some of their BTC holdings.",
+   "src": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 10:00 UTC",
+   "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+   "text": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
+   "src": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 08:56 UTC",
+   "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
+   "text": "Four Satoshi-era wallets moved 200 BTC into modern SegWit addresses on Thursday, shifting the coins out of early formats vulnerable to quantum computing right after an NSA…",
+   "src": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 07:28 UTC",
+   "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+   "text": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here's what the…",
+   "src": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 06:46 UTC",
+   "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+   "text": "The Nasdaq-listed company sold at nearly double what it paid, took the money in tether's USDT and says more sales may follow.",
+   "src": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 05:45 UTC",
+   "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+   "text": "Markets are once again assigning a small possibility that the Fed could hike rates by 50 basis points this month. Trump Media's loan fiasco is further souring sentiment.",
+   "src": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "03/12 05:14 UTC",
+   "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+   "text": "Blockchain.com can sell or lend the coins without asking Trump Media, which would have an unsecured claim for their return if the lender failed.",
+   "src": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
+  },
   {
    "tag": "CoinDesk",
    "d": "02/12 16:00 UTC",
@@ -14,55 +63,6 @@
    "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
    "text": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
    "src": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "02/12 13:09 UTC",
-   "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
-   "text": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy.",
-   "src": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "02/12 12:33 UTC",
-   "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-   "text": "Your day-ahead look for Dec. 2, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "02/12 11:45 UTC",
-   "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-   "text": "A short-lived rebound shows how little follow-through buyers can muster. Spot demand keeps evaporating whenever prices clear $60,000.",
-   "src": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "02/12 07:03 UTC",
-   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-   "text": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
-   "src": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "02/12 05:16 UTC",
-   "title": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
-   "text": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
-   "src": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "02/12 04:49 UTC",
-   "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-   "text": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
-   "src": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "01/12 22:21 UTC",
-   "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-   "text": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
-   "src": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
   }
  ],
  "calendar": [
