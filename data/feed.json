@@ -1,11 +1,46 @@
 {
- "updated": "2026-12-04T11:06:17Z",
+ "updated": "2026-12-04T23:00:12Z",
  "news": [
   {
    "tag": "CoinDesk",
+   "d": "04/12 20:22 UTC",
+   "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+   "text": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
+   "src": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "04/12 16:40 UTC",
+   "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+   "text": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
+   "src": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "04/12 15:10 UTC",
+   "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+   "text": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on…",
+   "src": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "04/12 11:55 UTC",
+   "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+   "text": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
+   "src": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "04/12 11:20 UTC",
+   "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+   "text": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
+   "src": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
+  },
+  {
+   "tag": "CoinDesk",
    "d": "04/12 11:00 UTC",
-   "title": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
-   "text": "Bitcoin rebounded above $51,000 as U.S. tech futures fell 2%, the dollar index climbed above 105 and Japan’s Metaplanet weighed selling $400 million in bitcoin.",
+   "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+   "text": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.",
    "src": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
   },
   {
@@ -28,41 +63,6 @@
    "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
    "text": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines…",
    "src": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "03/12 21:42 UTC",
-   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-   "text": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
-   "src": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "03/12 17:03 UTC",
-   "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-   "text": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
-   "src": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "03/12 15:26 UTC",
-   "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-   "text": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
-   "src": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "03/12 14:32 UTC",
-   "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-   "text": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders.",
-   "src": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "03/12 12:38 UTC",
-   "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-   "text": "Your day-ahead look for Dec. 3, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead"
   }
  ],
  "calendar": [
