@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-04T23:00:12Z",
+ "updated": "2026-12-05T10:00:29Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "05/12 02:11 UTC",
+   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+   "text": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+   "src": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "05/12 01:33 UTC",
+   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+   "text": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+   "src": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "04/12 23:59 UTC",
+   "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+   "text": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+   "src": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "04/12 23:51 UTC",
+   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+   "text": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+   "src": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
+  },
   {
    "tag": "CoinDesk",
    "d": "04/12 20:22 UTC",
@@ -11,7 +39,7 @@
   {
    "tag": "CoinDesk",
    "d": "04/12 16:40 UTC",
-   "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+   "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
    "text": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
    "src": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
   },
@@ -35,34 +63,6 @@
    "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
    "text": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
    "src": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "04/12 11:00 UTC",
-   "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-   "text": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.",
-   "src": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "04/12 06:48 UTC",
-   "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-   "text": "Bitcoin’s volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk.",
-   "src": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "04/12 06:05 UTC",
-   "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-   "text": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put…",
-   "src": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "04/12 04:16 UTC",
-   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-   "text": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines…",
-   "src": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
   }
  ],
  "calendar": [
