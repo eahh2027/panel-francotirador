@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-05T10:00:29Z",
+ "updated": "2026-12-05T21:53:33Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "05/12 17:56 UTC",
+   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+   "text": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+   "src": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "05/12 13:00 UTC",
+   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+   "text": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+   "src": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
+  },
   {
    "tag": "CoinDesk",
    "d": "05/12 02:11 UTC",
@@ -49,20 +63,6 @@
    "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
    "text": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on…",
    "src": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "04/12 11:55 UTC",
-   "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-   "text": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
-   "src": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "04/12 11:20 UTC",
-   "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-   "text": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
-   "src": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
   }
  ],
  "calendar": [
