@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:53:33Z",
+ "updated": "2026-12-06T08:58:56Z",
  "news": [
   {
    "tag": "CoinDesk",
@@ -67,59 +67,66 @@
  ],
  "calendar": [
   {
-   "iso": "2026-12-01T10:00:00-05:00",
-   "title": "ISM manufacturero",
-   "imp": 3,
-   "note": "Previsión 55.0 · Anterior 55.5",
-   "src": "https://www.forexfactory.com/calendar"
-  },
-  {
-   "iso": "2026-12-01T10:00:00-05:00",
-   "title": "Vacantes JOLTS",
-   "imp": 3,
-   "note": "Previsión 7.44M · Anterior 7.52M",
-   "src": "https://www.forexfactory.com/calendar"
-  },
-  {
-   "iso": "2026-12-03T10:00:00-05:00",
-   "title": "ISM servicios",
-   "imp": 3,
-   "note": "Previsión 54.6 · Anterior 54.5",
-   "src": "https://www.forexfactory.com/calendar"
-  },
-  {
-   "iso": "2026-12-04T08:30:00-05:00",
-   "title": "Salario por hora (mensual)",
+   "iso": "2026-12-09T14:00:00-05:00",
+   "title": "Decisión de tasas de la Fed",
    "imp": 4,
-   "note": "Previsión 0.3% · Anterior 0.4%",
+   "note": "Previsión 4.25% · Anterior 4.00% · Suele mover fuerte a cripto.",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
-   "iso": "2026-12-04T08:30:00-05:00",
-   "title": "Informe de empleo (NFP)",
+   "iso": "2026-12-09T14:00:00-05:00",
+   "title": "FOMC Economic Projections",
    "imp": 4,
-   "note": "Previsión 92K · Anterior 165K",
+   "note": "Suele mover fuerte a cripto.",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
-   "iso": "2026-12-04T08:30:00-05:00",
-   "title": "Tasa de desempleo",
+   "iso": "2026-12-09T14:00:00-05:00",
+   "title": "Comunicado de la Fed",
    "imp": 4,
-   "note": "Previsión 4.1% · Anterior 4.1%",
+   "note": "Suele mover fuerte a cripto.",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
-   "iso": "2026-12-04T10:00:00-05:00",
-   "title": "Confianza del consumidor (Michigan)",
-   "imp": 3,
-   "note": "Previsión 53.4 · Anterior 51.0",
+   "iso": "2026-12-09T14:30:00-05:00",
+   "title": "Conferencia de prensa de la Fed",
+   "imp": 4,
+   "note": "Suele mover fuerte a cripto.",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
-   "iso": "2026-12-04T10:00:00-05:00",
-   "title": "Prelim UoM Inflation Expectations",
+   "iso": "2026-12-10T08:30:00-05:00",
+   "title": "Inflación subyacente CPI",
+   "imp": 4,
+   "note": "Previsión 0.2% · Anterior 0.3%",
+   "src": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "iso": "2026-12-10T08:30:00-05:00",
+   "title": "Core CPI y/y",
+   "imp": 4,
+   "note": "Previsión 2.9% · Anterior 2.6%",
+   "src": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "iso": "2026-12-10T08:30:00-05:00",
+   "title": "Inflación CPI (mensual)",
+   "imp": 4,
+   "note": "Previsión -0.1% · Anterior 0.4%",
+   "src": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "iso": "2026-12-10T08:30:00-05:00",
+   "title": "Inflación CPI (anual)",
+   "imp": 4,
+   "note": "Previsión 3.7% · Anterior 3.7%",
+   "src": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "iso": "2026-12-11T14:00:00-05:00",
+   "title": "FOMC Member Waller Speaks",
    "imp": 3,
-   "note": "Anterior 4.3%",
+   "note": "Suele mover fuerte a cripto.",
    "src": "https://www.forexfactory.com/calendar"
   }
  ]
