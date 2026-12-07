@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-07T08:52:32Z",
+ "updated": "2026-12-07T21:03:58Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "07/12 18:23 UTC",
+   "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+   "text": "Cryptographers at Espresso Systems spent bitcoin on the live network from locks only a hash-based signature can open, and one version moves like any ordinary payment.",
+   "src": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "07/12 16:47 UTC",
+   "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+   "text": "Futures liquidations hit $5.6 billion on both Saturday and Sunday as the supply held at a loss climbed to a record 12.5 million BTC.",
+   "src": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "07/12 16:04 UTC",
+   "title": "Bitcoin’s extreme moves probably aren't going away. Here's why it matters",
+   "text": "Sudden shocks remain as prevalent as in 2016, exposing trading desks that rely on lower overall volatility to size up bets and set risk limits.",
+   "src": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "07/12 12:27 UTC",
+   "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
+   "text": "Your day-ahead look for Dec. 7, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "07/12 11:49 UTC",
+   "title": "Live updates: Bitcoin buoyed by hopes for quantum-resistant plan",
+   "text": "Markets are bracing for a Fed rate hike on Wednesday, with the Nasdaq down more than 1%.",
+   "src": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "07/12 11:41 UTC",
+   "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+   "text": "Bitcoin (BTC) has gained 3.2% since midnight UTC, rebounding from a weekend low near $40,800 as concerns over the security of its cryptographic signatures ease.",
+   "src": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "07/12 09:53 UTC",
+   "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+   "text": "Your look at what's coming in the week starting Dec. 7.",
+   "src": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead"
+  },
   {
    "tag": "CoinDesk",
    "d": "07/12 05:27 UTC",
@@ -14,55 +63,6 @@
    "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
    "text": "The exchange nearly emptied an $11.7 billion cold wallet on Sunday. River moved another 32,231 BTC a day earlier, while Binance and OKX have each pledged at least $10 million…",
    "src": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "06/12 16:31 UTC",
-   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-   "text": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
-   "src": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "05/12 17:56 UTC",
-   "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-   "text": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
-   "src": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "05/12 13:00 UTC",
-   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-   "text": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
-   "src": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "05/12 02:11 UTC",
-   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-   "text": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
-   "src": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "05/12 01:33 UTC",
-   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-   "text": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
-   "src": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "04/12 23:59 UTC",
-   "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-   "text": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
-   "src": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "04/12 23:51 UTC",
-   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-   "text": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
-   "src": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
   }
  ],
  "calendar": [
