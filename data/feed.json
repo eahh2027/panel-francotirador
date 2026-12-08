@@ -1,71 +1,78 @@
 {
- "updated": "2026-12-08T08:35:21Z",
+ "updated": "2026-12-08T20:13:40Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 15:52 UTC",
+   "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+   "text": "In a new rule and tweaks to other regulations, the regulator suggested new capital and customer protections in tokenization.",
+   "src": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 15:30 UTC",
+   "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
+   "text": "Executives at BlackRock, Morgan Stanley, Fidelity and Schwab outline their digital asset priorities for the coming year.",
+   "src": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 13:56 UTC",
+   "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+   "text": "The stablecoin giant is seeking a larger role in decentralized trading and lending, where its stablecoin rival Circle's USDC token has been popular.",
+   "src": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 12:49 UTC",
+   "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
+   "text": "The proposal would give bitcoin holders two ways to authorize payments, including one designed to resist quantum computers. But it would leave existing wallets unchanged, and…",
+   "src": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 12:44 UTC",
+   "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
+   "text": "After some early shakiness, U.S. stocks have turned higher one day ahead of an expected Federal Reserve rate hike.",
+   "src": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 12:15 UTC",
+   "title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
+   "text": "Your day-ahead look for Dec. 8, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 11:37 UTC",
+   "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+   "text": "Bitcoin (BTC) has gained 1% since midnight UTC as traders look to the Fed decision on Wednesday, with options still showing demand for downside protection.",
+   "src": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 11:15 UTC",
+   "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
+   "text": "The European Banking Authority found that half of surveyed banks are still at the planning concept stage or have no roadmap.",
+   "src": "https://www.coindesk.com/markets/2026/12/08/while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion"
+  },
   {
    "tag": "CoinDesk",
    "d": "08/12 05:29 UTC",
    "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
    "text": "With a December rate increase fully priced into futures markets, digital-asset desks and Wall Street are turning their focus to Chair Kevin Warsh’s press conference and the…",
    "src": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "08/12 05:21 UTC",
-   "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-   "text": "A bitcoin crash to about $40,800 forced publicly traded companies to sell holdings to repay loans, adding supply pressure to an already weak market.",
-   "src": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "08/12 04:02 UTC",
-   "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-   "text": "Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers. Users withdrew about $48 million after the warning, but…",
-   "src": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "08/12 01:27 UTC",
-   "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-   "text": "The group took no position on the controversial subject of whether vulnerable coins — such as those thought to belong to Satoshi — should be frozen or burned.",
-   "src": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "07/12 23:21 UTC",
-   "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-   "text": "A mass confirmation of 103 nominees will include two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets.",
-   "src": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "07/12 18:23 UTC",
-   "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-   "text": "Cryptographers at Espresso Systems spent bitcoin on the live network from locks only a hash-based signature can open, and one version moves like any ordinary payment.",
-   "src": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "07/12 16:47 UTC",
-   "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
-   "text": "Futures liquidations hit $5.6 billion on both Saturday and Sunday as the supply held at a loss climbed to a record 12.5 million BTC.",
-   "src": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "07/12 16:04 UTC",
-   "title": "Bitcoin’s extreme moves probably aren't going away. Here's why it matters",
-   "text": "Sudden shocks remain as prevalent as in 2016, exposing trading desks that rely on lower overall volatility to size up bets and set risk limits.",
-   "src": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "07/12 12:27 UTC",
-   "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
-   "text": "Your day-ahead look for Dec. 7, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level"
   }
  ],
  "calendar": [
+  {
+   "iso": "2026-12-08T09:30:00-05:00",
+   "title": "Treasury Sec Bessent Speaks",
+   "imp": 3,
+   "note": "",
+   "src": "https://www.forexfactory.com/calendar"
+  },
   {
    "iso": "2026-12-09T14:00:00-05:00",
    "title": "Decisión de tasas de la Fed",
