@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-07T21:03:58Z",
+ "updated": "2026-12-08T08:35:21Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 05:29 UTC",
+   "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+   "text": "With a December rate increase fully priced into futures markets, digital-asset desks and Wall Street are turning their focus to Chair Kevin Warsh’s press conference and the…",
+   "src": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 05:21 UTC",
+   "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+   "text": "A bitcoin crash to about $40,800 forced publicly traded companies to sell holdings to repay loans, adding supply pressure to an already weak market.",
+   "src": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 04:02 UTC",
+   "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+   "text": "Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers. Users withdrew about $48 million after the warning, but…",
+   "src": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "08/12 01:27 UTC",
+   "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+   "text": "The group took no position on the controversial subject of whether vulnerable coins — such as those thought to belong to Satoshi — should be frozen or burned.",
+   "src": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "07/12 23:21 UTC",
+   "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+   "text": "A mass confirmation of 103 nominees will include two names each for the agencies that are taking a lead in regulating crypto, tokenization and prediction markets.",
+   "src": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each"
+  },
   {
    "tag": "CoinDesk",
    "d": "07/12 18:23 UTC",
@@ -28,41 +63,6 @@
    "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
    "text": "Your day-ahead look for Dec. 7, 2026",
    "src": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "07/12 11:49 UTC",
-   "title": "Live updates: Bitcoin buoyed by hopes for quantum-resistant plan",
-   "text": "Markets are bracing for a Fed rate hike on Wednesday, with the Nasdaq down more than 1%.",
-   "src": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "07/12 11:41 UTC",
-   "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
-   "text": "Bitcoin (BTC) has gained 3.2% since midnight UTC, rebounding from a weekend low near $40,800 as concerns over the security of its cryptographic signatures ease.",
-   "src": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "07/12 09:53 UTC",
-   "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
-   "text": "Your look at what's coming in the week starting Dec. 7.",
-   "src": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "07/12 05:27 UTC",
-   "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
-   "text": "Bitcoin rebounds after last week’s 22% plunge, as AI companies clarify encryption fears and the market shows signs of being oversold.",
-   "src": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "07/12 04:39 UTC",
-   "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
-   "text": "The exchange nearly emptied an $11.7 billion cold wallet on Sunday. River moved another 32,231 BTC a day earlier, while Binance and OKX have each pledged at least $10 million…",
-   "src": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings"
   }
  ],
  "calendar": [
