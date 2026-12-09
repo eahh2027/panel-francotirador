@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-09T07:54:44Z",
+ "updated": "2026-12-09T19:10:11Z",
  "news": [
   {
    "tag": "CoinDesk",
-   "d": "09/12 07:22 UTC",
-   "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
-   "text": "The foundation has made cryptographic security the top priority for all its staff and is exploring ways to protect both wallets and validators by March 2027.",
-   "src": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks"
+   "d": "09/12 18:59 UTC",
+   "title": "Fed raises benchmark interest rates by 25 basis points, as expected",
+   "text": "It's the second rate hike of this monetary tightening cycle, with the central bank forecasting additional increases in 2027.",
+   "src": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
   },
   {
    "tag": "CoinDesk",
-   "d": "09/12 07:09 UTC",
-   "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
-   "text": "An early miner has moved thousands of bitcoin since Dec. 3. None of it has gone to exchanges, according to Kairos Research.",
-   "src": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange"
+   "d": "09/12 18:35 UTC",
+   "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
+   "text": "Ethereum researchers target wallet upgrades in 2027, while Bitcoin’s timetable remains uncertain. Industry insiders explain what holders and exchanges could face next year.",
+   "src": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect"
   },
   {
    "tag": "CoinDesk",
-   "d": "09/12 04:14 UTC",
-   "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
-   "text": "Traders pushed the odds of Satoshi moving bitcoin this year above 50% after Arkham briefly identified a 2009 wallet as his. The label was later removed, the odds collapsed and…",
-   "src": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet"
+   "d": "09/12 17:23 UTC",
+   "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
+   "text": "The network is planning security upgrades in 2027 as blockchain developers race to protect digital assets from emerging threats.",
+   "src": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board"
   },
   {
    "tag": "CoinDesk",
-   "d": "08/12 22:50 UTC",
-   "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
-   "text": "The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment.",
-   "src": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"
+   "d": "09/12 17:14 UTC",
+   "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
+   "text": "Wall Street's push toward nonstop trading, corporate cash management and AI payments could drive stablecoin use in 2027, executives of Circle, BlackRock, Google Cloud, B2C2 and…",
+   "src": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth"
   },
   {
    "tag": "CoinDesk",
-   "d": "08/12 15:52 UTC",
-   "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-   "text": "In a new rule and tweaks to other regulations, the regulator suggested new capital and customer protections in tokenization.",
-   "src": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets"
+   "d": "09/12 17:01 UTC",
+   "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
+   "text": "OCC Chief Jonathan Gould said his agency and the Treasury Department will beat the January 18 statutory deadline in finishing the Bank Secrecy Act piece.",
+   "src": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls"
   },
   {
    "tag": "CoinDesk",
-   "d": "08/12 15:30 UTC",
-   "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
-   "text": "Executives at BlackRock, Morgan Stanley, Fidelity and Schwab outline their digital asset priorities for the coming year.",
-   "src": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027"
+   "d": "09/12 13:13 UTC",
+   "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
+   "text": "The necessary hardware does not exist today and the attack has not been demonstrated on a live Bitcoin key.",
+   "src": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist"
   },
   {
    "tag": "CoinDesk",
-   "d": "08/12 13:56 UTC",
-   "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-   "text": "The stablecoin giant is seeking a larger role in decentralized trading and lending, where its stablecoin rival Circle's USDC token has been popular.",
-   "src": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment"
+   "d": "09/12 13:02 UTC",
+   "title": "Live updates: Bitcoin climbs above $50,000 as Fed hikes 25 basis points",
+   "text": "Crypto's gains come as signs of a bottoming process continue to pile up.",
+   "src": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
   },
   {
    "tag": "CoinDesk",
-   "d": "08/12 12:49 UTC",
-   "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
-   "text": "The proposal would give bitcoin holders two ways to authorize payments, including one designed to resist quantum computers. But it would leave existing wallets unchanged, and…",
-   "src": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken"
+   "d": "09/12 12:25 UTC",
+   "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
+   "text": "Your day-ahead look for Dec. 9, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise"
   },
   {
    "tag": "CoinDesk",
-   "d": "08/12 12:44 UTC",
-   "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
-   "text": "After some early shakiness, U.S. stocks have turned higher one day ahead of an expected Federal Reserve rate hike.",
-   "src": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
+   "d": "09/12 11:54 UTC",
+   "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
+   "text": "Bitcoin is holding near $48,400 following its steepest weekly decline since June 2022 amid quantum encryption concerns.",
+   "src": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
   }
  ],
  "calendar": [
