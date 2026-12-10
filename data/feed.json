@@ -1,11 +1,32 @@
 {
- "updated": "2026-12-09T19:10:11Z",
+ "updated": "2026-12-10T08:00:59Z",
  "news": [
   {
    "tag": "CoinDesk",
+   "d": "10/12 06:03 UTC",
+   "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
+   "text": "The pocket-sized Bitcube costs $137 and would generate just $6 a year in mining revenue, unless its owner gets lucky enough to mine an entire bitcoin block.",
+   "src": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "10/12 05:55 UTC",
+   "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+   "text": "Sen. Cynthia Lummis introduced a bill on Wednesday that would force single-asset crypto ETFs to hold forked coins for 180 days. BlackRock's IBIT, the largest bitcoin ETF at…",
+   "src": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "10/12 04:48 UTC",
+   "title": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
+   "text": "Bitcoin slips under $49,000 and Nasdaq futures fall 1% ahead of U.S. CPI data, as experts weigh whether cooler inflation could soften the Fed's hawkish stance.",
+   "src": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
+  },
+  {
+   "tag": "CoinDesk",
    "d": "09/12 18:59 UTC",
-   "title": "Fed raises benchmark interest rates by 25 basis points, as expected",
-   "text": "It's the second rate hike of this monetary tightening cycle, with the central bank forecasting additional increases in 2027.",
+   "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
+   "text": "Bitcoin slipped back below $50,000 and U.S. stocks declined in the minutes following the decision.",
    "src": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected"
   },
   {
@@ -42,27 +63,6 @@
    "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
    "text": "The necessary hardware does not exist today and the attack has not been demonstrated on a live Bitcoin key.",
    "src": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "09/12 13:02 UTC",
-   "title": "Live updates: Bitcoin climbs above $50,000 as Fed hikes 25 basis points",
-   "text": "Crypto's gains come as signs of a bottoming process continue to pile up.",
-   "src": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "09/12 12:25 UTC",
-   "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
-   "text": "Your day-ahead look for Dec. 9, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "09/12 11:54 UTC",
-   "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
-   "text": "Bitcoin is holding near $48,400 following its steepest weekly decline since June 2022 amid quantum encryption concerns.",
-   "src": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
   }
  ],
  "calendar": [
