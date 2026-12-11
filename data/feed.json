@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-10T19:33:14Z",
+ "updated": "2026-12-11T07:55:36Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "11/12 06:06 UTC",
+   "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+   "text": "The bank withdrew its Bitcoin Premium Income ETF in a Form AW filing, days after closing a $2.25 billion deal for options-ETF shop NEOS.",
+   "src": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "11/12 05:50 UTC",
+   "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+   "text": "Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed…",
+   "src": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "11/12 05:08 UTC",
+   "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+   "text": "Developer Robert Clarke says a suspected security weakness may allow attackers to recover the keys controlling certain Bitcoin addresses. Ledger has not yet confirmed the findings.",
+   "src": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins"
+  },
   {
    "tag": "CoinDesk",
    "d": "10/12 17:02 UTC",
@@ -42,27 +63,6 @@
    "title": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
    "text": "\"I wouldn’t describe myself as terribly focused on the equity markets per se,\" said Fed Chair Kevin Warsh yesterday.",
    "src": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "10/12 06:03 UTC",
-   "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
-   "text": "The pocket-sized Bitcube costs $137 and would generate just $6 a year in mining revenue, unless its owner gets lucky enough to mine an entire bitcoin block.",
-   "src": "https://www.coindesk.com/tech/2026/12/10/this-usd137-desktop-bitcoin-miner-offers-a-one-in-25-400-annual-shot-at-usd150-000"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "10/12 05:55 UTC",
-   "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
-   "text": "Sen. Cynthia Lummis introduced a bill on Wednesday that would force single-asset crypto ETFs to hold forked coins for 180 days. BlackRock's IBIT, the largest bitcoin ETF at…",
-   "src": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "10/12 04:48 UTC",
-   "title": "Bitcoin falls below $48,000 ahead of U.S. CPI inflation report",
-   "text": "Bitcoin slips under $48,000 and Nasdaq futures fall 1% ahead of U.S. CPI data, as experts weigh whether cooler inflation could soften the Fed's hawkish stance.",
-   "src": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
   }
  ],
  "calendar": [
