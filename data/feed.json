@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-11T07:55:36Z",
+ "updated": "2026-12-11T19:31:08Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "11/12 15:54 UTC",
+   "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+   "text": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the…",
+   "src": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "11/12 14:45 UTC",
+   "title": "Reports of bitcoin's death have always been greatly exaggerated",
+   "text": "",
+   "src": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "11/12 12:15 UTC",
+   "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
+   "text": "Your day-ahead look for Dec. 11, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "11/12 11:02 UTC",
+   "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+   "text": "A Sunday close below $46,492 would break the 2022 record after nine consecutive weekly losses erased roughly 46% of bitcoin’s value.",
+   "src": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "11/12 10:27 UTC",
+   "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
+   "text": "Crude oil fell to its weakest levels since the summer, but the Fed remains committed to continued monetary tightening.",
+   "src": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
+  },
   {
    "tag": "CoinDesk",
    "d": "11/12 06:06 UTC",
@@ -28,41 +63,6 @@
    "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
    "text": "Nakamoto shares have fallen more than 99% from their peak, several companies sold all their bitcoin, and Adam Back’s BSTR scrapped its listing deal.",
    "src": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "10/12 16:25 UTC",
-   "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
-   "text": "With the FDIC's vote to approve a final rule to govern stablecoin issuers, it joins the OCC and awaits the Federal Reserve.",
-   "src": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "10/12 12:22 UTC",
-   "title": "Bitcoin traders still have their seat belts on",
-   "text": "Your day-ahead look for Dec. 10, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/12/10/bitcoin-traders-still-have-their-seat-belts-on"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "10/12 11:48 UTC",
-   "title": "Dormant bitcoin address moves $28 million after 15 years",
-   "text": "After sitting untouched for over a decade, 568 BTC linked to Braiins (formerly Slush Pool) migrated to a multisignature address.",
-   "src": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "10/12 11:11 UTC",
-   "title": "U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target",
-   "text": "The report hit one day after the Federal Reserve raised interest rates and pledged continued rate hikes in 2027.",
-   "src": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "10/12 09:52 UTC",
-   "title": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
-   "text": "\"I wouldn’t describe myself as terribly focused on the equity markets per se,\" said Fed Chair Kevin Warsh yesterday.",
-   "src": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
   }
  ],
  "calendar": [
