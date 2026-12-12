@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-12T07:41:40Z",
+ "updated": "2026-12-12T19:18:39Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "12/12 18:55 UTC",
+   "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+   "text": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service.",
+   "src": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "12/12 17:43 UTC",
+   "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+   "text": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats.",
+   "src": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "12/12 15:00 UTC",
+   "title": "A 'Darwinian market' is coming, and Fed is the reason",
+   "text": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s…",
+   "src": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "12/12 13:38 UTC",
+   "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+   "text": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday.",
+   "src": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+  },
   {
    "tag": "CoinDesk",
    "d": "11/12 15:54 UTC",
@@ -35,34 +63,6 @@
    "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
    "text": "Crude oil fell to its weakest levels since the summer, but the Fed remains committed to continued monetary tightening.",
    "src": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "11/12 06:06 UTC",
-   "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
-   "text": "The bank withdrew its Bitcoin Premium Income ETF in a Form AW filing, days after closing a $2.25 billion deal for options-ETF shop NEOS.",
-   "src": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "11/12 05:50 UTC",
-   "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
-   "text": "Bitcoin fell for a second day and erased what was left of Wednesday's push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed…",
-   "src": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "11/12 05:08 UTC",
-   "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
-   "text": "Developer Robert Clarke says a suspected security weakness may allow attackers to recover the keys controlling certain Bitcoin addresses. Ledger has not yet confirmed the findings.",
-   "src": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "10/12 17:02 UTC",
-   "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
-   "text": "Nakamoto shares have fallen more than 99% from their peak, several companies sold all their bitcoin, and Adam Back’s BSTR scrapped its listing deal.",
-   "src": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit"
   }
  ],
  "calendar": [
