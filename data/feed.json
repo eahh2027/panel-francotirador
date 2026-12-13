@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-13T08:02:45Z",
+ "updated": "2026-12-13T19:17:15Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "13/12 17:32 UTC",
+   "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+   "text": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the…",
+   "src": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "13/12 15:31 UTC",
+   "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+   "text": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without…",
+   "src": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "13/12 15:29 UTC",
+   "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+   "text": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.",
+   "src": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
+  },
   {
    "tag": "CoinDesk",
    "d": "12/12 18:55 UTC",
@@ -42,27 +63,6 @@
    "title": "Reports of bitcoin's death have always been greatly exaggerated",
    "text": "",
    "src": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "11/12 12:15 UTC",
-   "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-   "text": "Your day-ahead look for Dec. 11, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "11/12 11:02 UTC",
-   "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
-   "text": "A Sunday close below $46,492 would break the 2022 record after nine consecutive weekly losses erased roughly 46% of bitcoin’s value.",
-   "src": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "11/12 10:27 UTC",
-   "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
-   "text": "Crude oil fell to its weakest levels since the summer, but the Fed remains committed to continued monetary tightening.",
-   "src": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
   }
  ],
  "calendar": [
