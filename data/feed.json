@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-13T19:17:15Z",
+ "updated": "2026-12-14T08:27:22Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "14/12 07:54 UTC",
+   "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+   "text": "Nearly all of the activity in the historic block came from automated batch-minting of a single Runes memecoin at rock-bottom fee rates.",
+   "src": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "14/12 06:29 UTC",
+   "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
+   "text": "Renewed ETF inflows and declining implied volatility suggest the worst may be behind us, 10x Research said.",
+   "src": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "14/12 05:16 UTC",
+   "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+   "text": "BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly tracking every one-time key.",
+   "src": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns"
+  },
   {
    "tag": "CoinDesk",
    "d": "13/12 17:32 UTC",
@@ -42,27 +63,6 @@
    "title": "A 'Darwinian market' is coming, and Fed is the reason",
    "text": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s…",
    "src": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "12/12 13:38 UTC",
-   "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-   "text": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday.",
-   "src": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "11/12 15:54 UTC",
-   "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-   "text": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the…",
-   "src": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "11/12 14:45 UTC",
-   "title": "Reports of bitcoin's death have always been greatly exaggerated",
-   "text": "",
-   "src": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated"
   }
  ],
  "calendar": [
