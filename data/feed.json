@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-14T08:27:22Z",
+ "updated": "2026-12-14T20:29:45Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "14/12 18:00 UTC",
+   "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+   "text": "The Office of the Comptroller of the Currency intends to meet a January deadline to get stablecoin oversight in place, so it's telling issuers to apply quickly for waivers.",
+   "src": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "14/12 15:09 UTC",
+   "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
+   "text": "Weak spot demand, a changing derivatives market and lingering quantum computing fears could slow bitcoin's recovery.",
+   "src": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "14/12 12:14 UTC",
+   "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+   "text": "The move halts BitMart's proposed restructuring plan following its July shutdown.",
+   "src": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "14/12 10:54 UTC",
+   "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
+   "text": "Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong.",
+   "src": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "14/12 10:16 UTC",
+   "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
+   "text": "Your look at what's coming in the week starting Dec. 14.",
+   "src": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "14/12 10:09 UTC",
+   "title": "Live updates: Bitcoin back on defense after snapping 9-week losing streak",
+   "text": "Markets now see more than an 80% chance of a January Fed hike, while the Bank of England and European Central Bank are both expected to raise rates on Thursday.",
+   "src": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
+  },
   {
    "tag": "CoinDesk",
    "d": "14/12 07:54 UTC",
@@ -21,48 +63,6 @@
    "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
    "text": "BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly tracking every one-time key.",
    "src": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "13/12 17:32 UTC",
-   "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-   "text": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the…",
-   "src": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "13/12 15:31 UTC",
-   "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-   "text": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without…",
-   "src": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "13/12 15:29 UTC",
-   "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-   "text": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.",
-   "src": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "12/12 18:55 UTC",
-   "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-   "text": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service.",
-   "src": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "12/12 17:43 UTC",
-   "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-   "text": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats.",
-   "src": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "12/12 15:00 UTC",
-   "title": "A 'Darwinian market' is coming, and Fed is the reason",
-   "text": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s…",
-   "src": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason"
   }
  ],
  "calendar": [
