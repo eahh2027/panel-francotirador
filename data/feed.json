@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-14T20:29:45Z",
+ "updated": "2026-12-15T08:00:43Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "15/12 04:42 UTC",
+   "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+   "text": "Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions.",
+   "src": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
+  },
   {
    "tag": "CoinDesk",
    "d": "14/12 18:00 UTC",
@@ -39,8 +46,8 @@
   {
    "tag": "CoinDesk",
    "d": "14/12 10:09 UTC",
-   "title": "Live updates: Bitcoin back on defense after snapping 9-week losing streak",
-   "text": "Markets now see more than an 80% chance of a January Fed hike, while the Bank of England and European Central Bank are both expected to raise rates on Thursday.",
+   "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
+   "text": "The bond market continued to rally even as the Fed showed no sign of backing down from its hawkishness.",
    "src": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
   },
   {
@@ -56,13 +63,6 @@
    "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
    "text": "Renewed ETF inflows and declining implied volatility suggest the worst may be behind us, 10x Research said.",
    "src": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "14/12 05:16 UTC",
-   "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-   "text": "BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly tracking every one-time key.",
-   "src": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns"
   }
  ],
  "calendar": [
@@ -77,7 +77,7 @@
    "iso": "2026-12-15T08:30:00-05:00",
    "title": "Precios al productor PPI",
    "imp": 4,
-   "note": "Previsión -0.2% · Anterior 0.3%",
+   "note": "Previsión -0.1% · Anterior 0.3%",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
@@ -98,7 +98,7 @@
    "iso": "2026-12-17T08:30:00-05:00",
    "title": "Philly Fed Manufacturing Index",
    "imp": 3,
-   "note": "Previsión 11.8 · Anterior 6.3 · Suele mover fuerte a cripto.",
+   "note": "Previsión 12.3 · Anterior 6.3 · Suele mover fuerte a cripto.",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
