@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-15T08:00:43Z",
+ "updated": "2026-12-15T19:32:10Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "15/12 17:43 UTC",
+   "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+   "text": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
+   "src": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "15/12 17:03 UTC",
+   "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+   "text": "The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak.",
+   "src": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "15/12 12:15 UTC",
+   "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+   "text": "Your day-ahead look for Dec. 15, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "15/12 10:46 UTC",
+   "title": "Live updates: Bitcoin slips below $45,000 as stocks continue to struggle",
+   "text": "U.S. producer price data showed some improvement from October, but not enough to shake the Fed from its intention to continue tightening monetary policy.",
+   "src": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
+  },
   {
    "tag": "CoinDesk",
    "d": "15/12 04:42 UTC",
@@ -35,34 +63,6 @@
    "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
    "text": "Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong.",
    "src": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "14/12 10:16 UTC",
-   "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
-   "text": "Your look at what's coming in the week starting Dec. 14.",
-   "src": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "14/12 10:09 UTC",
-   "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
-   "text": "The bond market continued to rally even as the Fed showed no sign of backing down from its hawkishness.",
-   "src": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "14/12 07:54 UTC",
-   "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-   "text": "Nearly all of the activity in the historic block came from automated batch-minting of a single Runes memecoin at rock-bottom fee rates.",
-   "src": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "14/12 06:29 UTC",
-   "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
-   "text": "Renewed ETF inflows and declining implied volatility suggest the worst may be behind us, 10x Research said.",
-   "src": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000"
   }
  ],
  "calendar": [
