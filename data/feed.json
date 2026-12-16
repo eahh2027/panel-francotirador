@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-16T07:00:38Z",
+ "updated": "2026-12-16T18:50:32Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "16/12 18:22 UTC",
+   "title": "For the first time in three years, bitcoin is falling harder than other coins",
+   "text": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in a sharp downturn.",
+   "src": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "16/12 14:00 UTC",
+   "title": "Bitcoin's obituaries are back, and that's a good thing",
+   "text": "Failed rallies and a 68% drop mirror 2018 and 2022, while the sellers, the new owners and December's encryption scare point to a market further along than it looks, argues…",
+   "src": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "16/12 13:00 UTC",
+   "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+   "text": "Coinbase is rolling out tokens backed by 11 BlackRock ETFs, giving investors access to a broader range of assets through blockchain-based markets.",
+   "src": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "16/12 12:21 UTC",
+   "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
+   "text": "Your day-ahead look for Dec. 16, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "16/12 12:01 UTC",
+   "title": "Live updates: Bitcoin slumps back to $43,000 as dollar's surge picks up steam",
+   "text": "It's familiar price action for crypto: sinking alongside stocks when they fall but failing to participate when equities rally.",
+   "src": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "16/12 10:45 UTC",
+   "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+   "text": "A classic Dow Theory sell signal just fired and the Fed's rate-hike plans could make it worse, according to one analyst.",
+   "src": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide"
+  },
   {
    "tag": "CoinDesk",
    "d": "16/12 03:20 UTC",
@@ -21,48 +63,6 @@
    "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
    "text": "The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak.",
    "src": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "15/12 12:15 UTC",
-   "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
-   "text": "Your day-ahead look for Dec. 15, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "15/12 10:46 UTC",
-   "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
-   "text": "U.S. producer price data showed some improvement from October, but not enough to shake the Fed from its intention to continue tightening monetary policy.",
-   "src": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "15/12 04:42 UTC",
-   "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-   "text": "Bitcoin slid below $44,000 as the dollar's continued rally signaled tighter global financial conditions.",
-   "src": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "14/12 18:00 UTC",
-   "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
-   "text": "The Office of the Comptroller of the Currency intends to meet a January deadline to get stablecoin oversight in place, so it's telling issuers to apply quickly for waivers.",
-   "src": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "14/12 15:09 UTC",
-   "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
-   "text": "Weak spot demand, a changing derivatives market and lingering quantum computing fears could slow bitcoin's recovery.",
-   "src": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "14/12 12:14 UTC",
-   "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
-   "text": "The move halts BitMart's proposed restructuring plan following its July shutdown.",
-   "src": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators"
   }
  ],
  "calendar": [
