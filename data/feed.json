@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-17T07:01:53Z",
+ "updated": "2026-12-17T18:50:45Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "17/12 12:22 UTC",
+   "title": "Bitcoin's scariest signal is here and it has a bullish history",
+   "text": "Your day-ahead look for Dec. 17, 2026",
+   "src": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "17/12 11:06 UTC",
+   "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+   "text": "The Nasdaq is higher by 3% as Nvidia surges 10%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates steady.",
+   "src": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "17/12 09:38 UTC",
+   "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+   "text": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging heading into year-end.",
+   "src": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
+  },
   {
    "tag": "CoinDesk",
    "d": "16/12 18:22 UTC",
@@ -14,55 +35,6 @@
    "title": "Bitcoin's obituaries are back, and that's a good thing",
    "text": "Failed rallies and a 68% drop mirror 2018 and 2022, while the sellers, the new owners and December's encryption scare point to a market further along than it looks, argues…",
    "src": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "16/12 13:00 UTC",
-   "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-   "text": "Coinbase is rolling out tokens backed by 11 BlackRock ETFs, giving investors access to a broader range of assets through blockchain-based markets.",
-   "src": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "16/12 12:21 UTC",
-   "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-   "text": "Your day-ahead look for Dec. 16, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "16/12 12:01 UTC",
-   "title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
-   "text": "The Nasdaq gained nearly 2%, helping bitcoin climb nearly 3% from session lows.",
-   "src": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "16/12 10:45 UTC",
-   "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-   "text": "A classic Dow Theory sell signal just fired and the Fed's rate-hike plans could make it worse, according to one analyst.",
-   "src": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "16/12 03:20 UTC",
-   "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
-   "text": "Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by 36% since May, unwinding an earlier preferred-stock sale through…",
-   "src": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "15/12 17:43 UTC",
-   "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-   "text": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
-   "src": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "15/12 17:03 UTC",
-   "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-   "text": "The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak.",
-   "src": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product"
   }
  ],
  "calendar": [
