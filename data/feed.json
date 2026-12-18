@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17T18:50:45Z",
+ "updated": "2026-12-18T07:03:56Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "18/12 05:30 UTC",
+   "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+   "text": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
+   "src": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "17/12 20:44 UTC",
+   "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+   "text": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
+   "src": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027"
+  },
   {
    "tag": "CoinDesk",
    "d": "17/12 12:22 UTC",
@@ -11,8 +25,8 @@
   {
    "tag": "CoinDesk",
    "d": "17/12 11:06 UTC",
-   "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
-   "text": "The Nasdaq is higher by 3% as Nvidia surges 10%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates steady.",
+   "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
+   "text": "The Nasdaq rose 4.2% Thursday and the S&P 500 gained 3.2%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates steady.",
    "src": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
   },
   {
@@ -28,13 +42,6 @@
    "title": "For the first time in three years, bitcoin is falling harder than other coins",
    "text": "Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. Since at least mid-2024, that hasn’t happened in a sharp downturn.",
    "src": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "16/12 14:00 UTC",
-   "title": "Bitcoin's obituaries are back, and that's a good thing",
-   "text": "Failed rallies and a 68% drop mirror 2018 and 2022, while the sellers, the new owners and December's encryption scare point to a market further along than it looks, argues…",
-   "src": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing"
   }
  ],
  "calendar": [
