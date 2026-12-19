@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:53:02Z",
+ "updated": "2026-12-19T06:54:12Z",
  "news": [
   {
    "tag": "CoinDesk",
@@ -11,8 +11,8 @@
   {
    "tag": "CoinDesk",
    "d": "18/12 10:37 UTC",
-   "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
-   "text": "Micron is down 10% after earnings results last night, but gains in many of the Mag 7 are helping the Nasdaq to a small advance.",
+   "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
+   "text": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.",
    "src": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
   },
   {
@@ -49,13 +49,6 @@
    "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
    "text": "The Nasdaq rose 4.2% Thursday and the S&P 500 gained 3.2%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates steady.",
    "src": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "17/12 09:38 UTC",
-   "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-   "text": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging heading into year-end.",
-   "src": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
   }
  ],
  "calendar": [
