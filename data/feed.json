@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:45:12Z",
+ "updated": "2026-12-20T06:56:19Z",
  "news": [
   {
    "tag": "CoinDesk",
@@ -53,52 +53,31 @@
  ],
  "calendar": [
   {
-   "iso": "2026-12-15T08:30:00-05:00",
-   "title": "PPI subyacente",
+   "iso": "2026-12-22T10:00:00-05:00",
+   "title": "Confianza del consumidor (CB)",
+   "imp": 3,
+   "note": "Previsión 101.6 · Anterior 103.3",
+   "src": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "iso": "2026-12-23T08:30:00-05:00",
+   "title": "PCE subyacente",
    "imp": 4,
    "note": "Previsión 0.2% · Anterior 0.3%",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
-   "iso": "2026-12-15T08:30:00-05:00",
-   "title": "Precios al productor PPI",
+   "iso": "2026-12-23T08:30:00-05:00",
+   "title": "PIB final",
    "imp": 4,
-   "note": "Previsión -0.1% · Anterior 0.3%",
+   "note": "Previsión 4.3% · Anterior 4.3%",
    "src": "https://www.forexfactory.com/calendar"
   },
   {
-   "iso": "2026-12-16T08:30:00-05:00",
-   "title": "Ventas minoristas subyacentes",
-   "imp": 4,
-   "note": "Previsión -0.1% · Anterior 0.6%",
-   "src": "https://www.forexfactory.com/calendar"
-  },
-  {
-   "iso": "2026-12-16T08:30:00-05:00",
-   "title": "Ventas minoristas",
-   "imp": 4,
-   "note": "Previsión 0.0% · Anterior 0.2%",
-   "src": "https://www.forexfactory.com/calendar"
-  },
-  {
-   "iso": "2026-12-17T08:30:00-05:00",
-   "title": "Philly Fed Manufacturing Index",
+   "iso": "2026-12-23T08:30:00-05:00",
+   "title": "Final GDP Price Index q/q",
    "imp": 3,
-   "note": "Previsión 12.3 · Anterior 6.3 · Suele mover fuerte a cripto.",
-   "src": "https://www.forexfactory.com/calendar"
-  },
-  {
-   "iso": "2026-12-18T10:00:00-05:00",
-   "title": "Revised UoM Consumer Sentiment",
-   "imp": 3,
-   "note": "Previsión 55.8 · Anterior 55.7",
-   "src": "https://www.forexfactory.com/calendar"
-  },
-  {
-   "iso": "2026-12-18T10:00:00-05:00",
-   "title": "Revised UoM Inflation Expectations",
-   "imp": 3,
-   "note": "Anterior 3.5%",
+   "note": "Previsión 1.9% · Anterior 1.9%",
    "src": "https://www.forexfactory.com/calendar"
   }
  ]
