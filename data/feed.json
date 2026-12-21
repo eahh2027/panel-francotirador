@@ -1,61 +1,68 @@
 {
- "updated": "2026-12-21T06:01:57Z",
+ "updated": "2026-12-21T17:48:26Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "21/12 16:45 UTC",
+   "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+   "text": "The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk.",
+   "src": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "21/12 13:59 UTC",
+   "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+   "text": "A new proposal would allow bitcoin holders to keep using today's cheaper digital signatures while keeping quantum-resistant methods in reserve, an approach some developers say…",
+   "src": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "21/12 13:28 UTC",
+   "title": "Strategy triplica sus compras de Bitcoin a 1.500 BTC mientras las ventas de acciones recaudan 630 millones de dólares",
+   "text": "Strategy compró 500 Bitcoin en cada una de las dos semanas anteriores antes de aumentar sus compras a 1.500 BTC y gastar 328,3 millones de dólares en recompras de acciones…",
+   "src": "https://cointelegraph.es/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "21/12 12:49 UTC",
+   "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+   "text": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators…",
+   "src": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "21/12 12:14 UTC",
+   "title": "Coinbase y Kakao Pay se asocian para desarrollar una stablecoin vinculada al won surcoreano",
+   "text": "Coinbase y la empresa surcoreana de tecnología financiera Kakao Pay exploran una stablecoin respaldada por el won y formas de ampliar su alcance en los mercados globales.",
+   "src": "https://cointelegraph.es/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "21/12 10:32 UTC",
+   "title": "El Senado de EE. UU. confirma a cuatro nuevos comisionados de la SEC y la CFTC",
+   "text": "El Senado de EE. UU. confirmó cuatro nuevos nombramientos para la SEC y la CFTC, poniendo fin al periodo en el que el presidente de la CFTC, Michael Selig, fue el único…",
+   "src": "https://cointelegraph.es/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "21/12 10:02 UTC",
+   "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+   "text": "Following a dramatic run higher in recent days, Anthropic fell sharply on Monday upon its official inclusion in the Nasdaq-100.",
+   "src": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "21/12 09:18 UTC",
+   "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+   "text": "The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the divergence.",
+   "src": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why"
+  },
   {
    "tag": "CoinDesk",
    "d": "21/12 05:16 UTC",
    "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
    "text": "The amount of bitcoin held behind publicly revealed keys has fallen about 22%, with large exchanges moving hundreds of thousands of coins into addresses that conceal their keys.",
    "src": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "21/12 00:22 UTC",
-   "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-   "text": "\"The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation,\" said legendary cypherpunk Adam Back.",
-   "src": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "20/12 22:21 UTC",
-   "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-   "text": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors.",
-   "src": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "19/12 13:00 UTC",
-   "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-   "text": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source.",
-   "src": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "19/12 12:39 UTC",
-   "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-   "text": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.",
-   "src": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "18/12 12:22 UTC",
-   "title": "Bitcoin’s year in summary: More pain, less gain",
-   "text": "Your day-ahead look for Dec. 18, 2026",
-   "src": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "18/12 10:37 UTC",
-   "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-   "text": "After a shaky start to the week, the Nasdaq was on track for a second straight day of big gains.",
-   "src": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "18/12 07:52 UTC",
-   "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-   "text": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies…",
-   "src": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
   }
  ],
  "calendar": [
