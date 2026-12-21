@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-20T18:53:07Z",
+ "updated": "2026-12-21T06:01:57Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "21/12 05:16 UTC",
+   "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+   "text": "The amount of bitcoin held behind publicly revealed keys has fallen about 22%, with large exchanges moving hundreds of thousands of coins into addresses that conceal their keys.",
+   "src": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "21/12 00:22 UTC",
+   "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+   "text": "\"The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation,\" said legendary cypherpunk Adam Back.",
+   "src": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "20/12 22:21 UTC",
+   "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+   "text": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors.",
+   "src": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+  },
   {
    "tag": "CoinDesk",
    "d": "19/12 13:00 UTC",
@@ -35,20 +56,6 @@
    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
    "text": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies…",
    "src": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "18/12 05:30 UTC",
-   "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-   "text": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
-   "src": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "17/12 20:44 UTC",
-   "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-   "text": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
-   "src": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027"
   }
  ],
  "calendar": [
