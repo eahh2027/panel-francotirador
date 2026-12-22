@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-22T04:56:18Z",
+ "updated": "2026-12-22T16:56:14Z",
  "news": [
+  {
+   "tag": "Cointelegraph",
+   "d": "22/12 13:00 UTC",
+   "title": "El dilema cuántico de Bitcoin podría dividir la red en dos, dice Shaulov",
+   "text": "El CEO de Fireblocks, Michael Shaulov, afirma que los inversores de Bitcoin tienen un incentivo financiero para apoyar una cadena que opte por congelar las monedas vulnerables.",
+   "src": "https://cointelegraph.es/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "22/12 12:58 UTC",
+   "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+   "text": "After a dramatic four-day run higher, Nasdaq-100 futures are down nearly 1.5%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.",
+   "src": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "22/12 12:23 UTC",
+   "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+   "text": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing…",
+   "src": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "22/12 11:40 UTC",
+   "title": "La principal empresa surcoreana de tesorería en Bitcoin planea vender todos sus Bitcoin",
+   "text": "Bitmax, de Corea del Sur, planea convertir todos sus Bitcoin en USDt, alegando incertidumbre sobre la recuperación de Bitcoin a corto plazo.",
+   "src": "https://cointelegraph.es/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "22/12 07:55 UTC",
+   "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+   "text": "Bitmax, whose shares surged 420% in the first half of 2025, plans to convert its entire bitcoin holding into USDT to limit further losses alongside a deal that would change…",
+   "src": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "22/12 05:28 UTC",
+   "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+   "text": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet.",
+   "src": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "22/12 05:21 UTC",
+   "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+   "text": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the…",
+   "src": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+  },
   {
    "tag": "Cointelegraph",
    "d": "22/12 00:25 UTC",
@@ -14,55 +63,6 @@
    "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
    "text": "The SEC's overhaul could make it easier for onchain markets to compete with traditional platforms.",
    "src": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "21/12 19:25 UTC",
-   "title": "Los fondos de BlackRock y VanEck obtienen las mejores posiciones en la evaluación de riesgo de tokens de Solana",
-   "text": "Los 12 fondos tokenizados recibieron calificaciones de BBB+ o superiores bajo un marco que evalúa los riesgos financieros, tecnológicos y operativos de la tokenización.",
-   "src": "https://cointelegraph.es/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "21/12 16:45 UTC",
-   "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-   "text": "The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk.",
-   "src": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "21/12 13:59 UTC",
-   "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-   "text": "A new proposal would allow bitcoin holders to keep using today's cheaper digital signatures while keeping quantum-resistant methods in reserve, an approach some developers say…",
-   "src": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "21/12 13:28 UTC",
-   "title": "Strategy triplica sus compras de Bitcoin a 1.500 BTC mientras las ventas de acciones recaudan 630 millones de dólares",
-   "text": "Strategy compró 500 Bitcoin en cada una de las dos semanas anteriores antes de aumentar sus compras a 1.500 BTC y gastar 328,3 millones de dólares en recompras de acciones…",
-   "src": "https://cointelegraph.es/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "21/12 12:49 UTC",
-   "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-   "text": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators…",
-   "src": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "21/12 12:14 UTC",
-   "title": "Coinbase y Kakao Pay se asocian para desarrollar una stablecoin vinculada al won surcoreano",
-   "text": "Coinbase y la empresa surcoreana de tecnología financiera Kakao Pay exploran una stablecoin respaldada por el won y formas de ampliar su alcance en los mercados globales.",
-   "src": "https://cointelegraph.es/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "21/12 10:32 UTC",
-   "title": "El Senado de EE. UU. confirma a cuatro nuevos comisionados de la SEC y la CFTC",
-   "text": "El Senado de EE. UU. confirmó cuatro nuevos nombramientos para la SEC y la CFTC, poniendo fin al periodo en el que el presidente de la CFTC, Michael Selig, fue el único…",
-   "src": "https://cointelegraph.es/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "calendar": [
