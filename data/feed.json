@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-24T03:55:52Z",
+ "updated": "2026-12-24T15:53:43Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "24/12 13:17 UTC",
+   "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+   "text": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
+   "src": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "24/12 10:56 UTC",
+   "title": "El Tesoro de EE. UU. finaliza las normas para la supervisión estatal de las stablecoins",
+   "text": "Los emisores de stablecoins con licencia estatal que cumplan los requisitos podrán seguir operando durante un máximo de 12 meses mientras los reguladores federales revisan los…",
+   "src": "https://cointelegraph.es/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "24/12 07:41 UTC",
+   "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+   "text": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
+   "src": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "24/12 05:59 UTC",
+   "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+   "text": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affecting smaller amounts.",
+   "src": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "24/12 05:28 UTC",
+   "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+   "text": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from…",
+   "src": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "24/12 04:27 UTC",
+   "title": "Más del 70% de los bancos y corredores surcoreanos encuestados contemplan acuerdos con stablecoins",
+   "text": "Una encuesta del Banco de Corea también reveló que cerca del 40% de los encuestados planeaba aumentar sus inversiones de capital en exchanges de criptomonedas.",
+   "src": "https://cointelegraph.es/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "tag": "Cointelegraph",
    "d": "24/12 02:53 UTC",
@@ -21,48 +63,6 @@
    "title": "La OCC evalúa flexibilizar las normas sobre stablecoin antes de la entrada en vigor de la GENIUS Act",
    "text": "La OCC está revisando los requisitos de respaldo financiero para los emisores de stablecoin antes de la entrada en vigor de la GENIUS Act en enero.",
    "src": "https://cointelegraph.es/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "23/12 12:56 UTC",
-   "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-   "text": "Crypto was giving back some of its Tuesday gains as the Fed remains on track to further tighten monetary policy in early 2027.",
-   "src": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "23/12 12:30 UTC",
-   "title": "Los desarrolladores de Ethereum respaldan PQ Orbit para una actualización del consenso poscuántico",
-   "text": "PQ Orbit introduciría firmas de validadores resistentes a la computación cuántica en Ethereum, pero los validadores más pequeños podrían enfrentar mayores fluctuaciones en las…",
-   "src": "https://cointelegraph.es/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "23/12 11:05 UTC",
-   "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-   "text": "Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide.",
-   "src": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "23/12 09:00 UTC",
-   "title": "China vuelve a arremeter contra la minería de Bitcoin, esta vez apunta a la producción de equipos",
-   "text": "La definición propuesta por China de la minería de criptomonedas también abarcaría el almacenamiento y la reparación de equipos de minería, así como las operaciones de los…",
-   "src": "https://cointelegraph.es/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "23/12 06:43 UTC",
-   "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-   "text": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check.",
-   "src": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "23/12 06:02 UTC",
-   "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-   "text": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant…",
-   "src": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers"
   }
  ],
  "calendar": [
