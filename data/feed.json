@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-24T15:53:43Z",
+ "updated": "2026-12-25T02:55:46Z",
  "news": [
+  {
+   "tag": "Cointelegraph",
+   "d": "24/12 16:26 UTC",
+   "title": "Bitcoin se acerca a los USD 50.000 mientras disminuyen las tensiones globales, pero el repunte navideño enfrenta riesgos",
+   "text": "Bitcoin subió a medida que disminuyeron las tensiones geopolíticas, pero la menor actividad de trading durante Navidad y la débil demanda de ETF podrían poner en riesgo su…",
+   "src": "https://cointelegraph.es/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "tag": "CoinDesk",
    "d": "24/12 13:17 UTC",
-   "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+   "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
    "text": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
    "src": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
   },
@@ -56,13 +63,6 @@
    "title": "Bitcoin cotiza cerca de los 47.000 dólares mientras la inflación de EE. UU. alimenta las expectativas de una subida de tasas",
    "text": "Los operadores descuentan una probabilidad del 85% de una subida de tasas en enero, mientras las salidas netas de los ETF de Bitcoin al contado de EE. UU. han alcanzado los…",
    "src": "https://cointelegraph.es/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "23/12 17:14 UTC",
-   "title": "La OCC evalúa flexibilizar las normas sobre stablecoin antes de la entrada en vigor de la GENIUS Act",
-   "text": "La OCC está revisando los requisitos de respaldo financiero para los emisores de stablecoin antes de la entrada en vigor de la GENIUS Act en enero.",
-   "src": "https://cointelegraph.es/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "calendar": [
