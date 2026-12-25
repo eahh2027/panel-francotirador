@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-25T02:55:46Z",
+ "updated": "2026-12-25T13:57:02Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "25/12 13:00 UTC",
+   "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+   "text": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
+   "src": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "25/12 12:30 UTC",
+   "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+   "text": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
+   "src": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "25/12 09:42 UTC",
+   "title": "Bitcoin alcanza los 50.000 dólares por primera vez en 2 semanas mientras se mantiene el repunte de Santa Claus",
+   "text": "Bitcoin subió a su nivel más alto desde el 10 de diciembre el día de Navidad, pero una posible «cruz de la muerte» en enero podría indicar una mayor debilidad.",
+   "src": "https://cointelegraph.es/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "25/12 08:44 UTC",
+   "title": "Los ETF de Bitcoin atraen 282 millones de dólares en Nochebuena y revierten las salidas semanales",
+   "text": "Los ETF de Bitcoin al contado de EE. UU. terminaron la semana bursátil acortada por las festividades con entradas netas de 7,6 millones de dólares, después de que los…",
+   "src": "https://cointelegraph.es/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "25/12 06:45 UTC",
+   "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+   "text": "Draft rules would classify manufacturing, storing and repairing mining machines as mining itself, raising questions for Chinese suppliers whose customers span the globe.",
+   "src": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "25/12 06:12 UTC",
+   "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+   "text": "Bitcoin rose almost 5% over 24 hours to reach its highest level in two weeks after President Trump ruled out attacks on Iran in the immediate future.",
+   "src": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+  },
   {
    "tag": "Cointelegraph",
    "d": "24/12 16:26 UTC",
@@ -21,48 +63,6 @@
    "title": "El Tesoro de EE. UU. finaliza las normas para la supervisión estatal de las stablecoins",
    "text": "Los emisores de stablecoins con licencia estatal que cumplan los requisitos podrán seguir operando durante un máximo de 12 meses mientras los reguladores federales revisan los…",
    "src": "https://cointelegraph.es/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "24/12 07:41 UTC",
-   "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-   "text": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
-   "src": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "24/12 05:59 UTC",
-   "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-   "text": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affecting smaller amounts.",
-   "src": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "24/12 05:28 UTC",
-   "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-   "text": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from…",
-   "src": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "24/12 04:27 UTC",
-   "title": "Más del 70% de los bancos y corredores surcoreanos encuestados contemplan acuerdos con stablecoins",
-   "text": "Una encuesta del Banco de Corea también reveló que cerca del 40% de los encuestados planeaba aumentar sus inversiones de capital en exchanges de criptomonedas.",
-   "src": "https://cointelegraph.es/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "24/12 02:53 UTC",
-   "title": "La policía de Singapur y Tether recuperan 3,8 millones de dólares en criptoactivos robados en 6 horas",
-   "text": "Tether congeló más de 3.700 millones de dólares en activos ilícitos este año.",
-   "src": "https://cointelegraph.es/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "23/12 17:40 UTC",
-   "title": "Bitcoin cotiza cerca de los 47.000 dólares mientras la inflación de EE. UU. alimenta las expectativas de una subida de tasas",
-   "text": "Los operadores descuentan una probabilidad del 85% de una subida de tasas en enero, mientras las salidas netas de los ETF de Bitcoin al contado de EE. UU. han alcanzado los…",
-   "src": "https://cointelegraph.es/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "calendar": [
