@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-26T01:04:31Z",
+ "updated": "2026-12-26T12:53:11Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "26/12 12:30 UTC",
+   "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+   "text": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was…",
+   "src": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "26/12 02:00 UTC",
+   "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+   "text": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at…",
+   "src": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+  },
   {
    "tag": "Cointelegraph",
    "d": "25/12 18:00 UTC",
@@ -49,20 +63,6 @@
    "title": "Los ETF de Bitcoin atraen 282 millones de dólares en Nochebuena y revierten las salidas semanales",
    "text": "Los ETF de Bitcoin al contado de EE. UU. terminaron la semana bursátil acortada por las festividades con entradas netas de 7,6 millones de dólares, después de que los…",
    "src": "https://cointelegraph.es/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "25/12 06:45 UTC",
-   "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-   "text": "Draft rules would classify manufacturing, storing and repairing mining machines as mining itself, raising questions for Chinese suppliers whose customers span the globe.",
-   "src": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "25/12 06:12 UTC",
-   "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-   "text": "Bitcoin rose almost 5% over 24 hours to reach its highest level in two weeks after President Trump ruled out attacks on Iran in the immediate future.",
-   "src": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
   }
  ],
  "calendar": [
