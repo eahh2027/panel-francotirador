@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-25T13:57:02Z",
+ "updated": "2026-12-26T01:04:31Z",
  "news": [
+  {
+   "tag": "Cointelegraph",
+   "d": "25/12 18:00 UTC",
+   "title": "Bitcoin se hizo popular, pero ¿puede seguir siendo revolucionario?",
+   "text": "Mientras Wall Street adopta Bitcoin, su creciente adopción institucional plantea dudas sobre su promesa original de libertad financiera, soberanía individual y descentralización.",
+   "src": "https://cointelegraph.es/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "25/12 17:00 UTC",
+   "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+   "text": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they…",
+   "src": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "25/12 16:04 UTC",
+   "title": "Bitcoin alcanza los 50.000 $, pero Glassnode advierte que el mercado podría no haber tocado fondo",
+   "text": "Los patrones históricos del mercado sugieren que Bitcoin sigue expuesto a nuevos mínimos durante los tres meses posteriores a una venta masiva importante.",
+   "src": "https://cointelegraph.es/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "tag": "CoinDesk",
    "d": "25/12 13:00 UTC",
@@ -42,27 +63,6 @@
    "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
    "text": "Bitcoin rose almost 5% over 24 hours to reach its highest level in two weeks after President Trump ruled out attacks on Iran in the immediate future.",
    "src": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "24/12 16:26 UTC",
-   "title": "Bitcoin se acerca a los USD 50.000 mientras disminuyen las tensiones globales, pero el repunte navideño enfrenta riesgos",
-   "text": "Bitcoin subió a medida que disminuyeron las tensiones geopolíticas, pero la menor actividad de trading durante Navidad y la débil demanda de ETF podrían poner en riesgo su…",
-   "src": "https://cointelegraph.es/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "24/12 13:17 UTC",
-   "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-   "text": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
-   "src": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "24/12 10:56 UTC",
-   "title": "El Tesoro de EE. UU. finaliza las normas para la supervisión estatal de las stablecoins",
-   "text": "Los emisores de stablecoins con licencia estatal que cumplan los requisitos podrán seguir operando durante un máximo de 12 meses mientras los reguladores federales revisan los…",
-   "src": "https://cointelegraph.es/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "calendar": [
