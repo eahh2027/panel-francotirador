@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-26T12:53:11Z",
+ "updated": "2026-12-27T01:04:40Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "26/12 17:30 UTC",
+   "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+   "text": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders…",
+   "src": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+  },
   {
    "tag": "CoinDesk",
    "d": "26/12 12:30 UTC",
@@ -56,13 +63,6 @@
    "title": "Bitcoin alcanza los 50.000 dólares por primera vez en 2 semanas mientras se mantiene el repunte de Santa Claus",
    "text": "Bitcoin subió a su nivel más alto desde el 10 de diciembre el día de Navidad, pero una posible «cruz de la muerte» en enero podría indicar una mayor debilidad.",
    "src": "https://cointelegraph.es/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "25/12 08:44 UTC",
-   "title": "Los ETF de Bitcoin atraen 282 millones de dólares en Nochebuena y revierten las salidas semanales",
-   "text": "Los ETF de Bitcoin al contado de EE. UU. terminaron la semana bursátil acortada por las festividades con entradas netas de 7,6 millones de dólares, después de que los…",
-   "src": "https://cointelegraph.es/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "calendar": [
