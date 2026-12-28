@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-28T01:13:03Z",
+ "updated": "2026-12-28T13:05:05Z",
  "news": [
   {
-   "tag": "CoinDesk",
-   "d": "26/12 17:30 UTC",
-   "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-   "text": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders…",
-   "src": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+   "tag": "Cointelegraph",
+   "d": "28/12 10:36 UTC",
+   "title": "El ataque a Cuba ensombrece las perspectivas del precio de BTC en 50.000 dólares: tres cosas que debes saber sobre Bitcoin esta semana",
+   "text": "Bitcoin retrocedió desde máximos de dos semanas mientras los operadores evaluaban los ataques militares de EE. UU. contra Cuba y la transferencia de 1.660 millones de dólares…",
+   "src": "https://cointelegraph.es/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "tag": "CoinDesk",
-   "d": "26/12 12:30 UTC",
-   "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-   "text": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was…",
-   "src": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are"
+   "d": "28/12 10:20 UTC",
+   "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+   "text": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards.",
+   "src": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
   },
   {
    "tag": "CoinDesk",
-   "d": "26/12 02:00 UTC",
-   "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-   "text": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at…",
-   "src": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+   "d": "28/12 08:35 UTC",
+   "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+   "text": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.",
+   "src": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "28/12 07:54 UTC",
+   "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+   "text": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.",
+   "src": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "28/12 07:07 UTC",
+   "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+   "text": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight.",
+   "src": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "28/12 05:08 UTC",
+   "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+   "text": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the…",
+   "src": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "28/12 04:04 UTC",
+   "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+   "text": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest…",
+   "src": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
   },
   {
    "tag": "Cointelegraph",
-   "d": "25/12 18:00 UTC",
-   "title": "Bitcoin se hizo popular, pero ¿puede seguir siendo revolucionario?",
-   "text": "Mientras Wall Street adopta Bitcoin, su creciente adopción institucional plantea dudas sobre su promesa original de libertad financiera, soberanía individual y descentralización.",
-   "src": "https://cointelegraph.es/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "25/12 17:00 UTC",
-   "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-   "text": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they…",
-   "src": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
+   "d": "28/12 03:28 UTC",
+   "title": "Bitcoin cae a 48,5 mil dólares mientras el repunte navideño vuelve a perder impulso",
+   "text": "Bitcoin ha caído entre Navidad y Nochevieja en siete de los últimos 10 años.",
+   "src": "https://cointelegraph.es/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "tag": "Cointelegraph",
-   "d": "25/12 16:04 UTC",
-   "title": "Bitcoin alcanza los 50.000 $, pero Glassnode advierte que el mercado podría no haber tocado fondo",
-   "text": "Los patrones históricos del mercado sugieren que Bitcoin sigue expuesto a nuevos mínimos durante los tres meses posteriores a una venta masiva importante.",
-   "src": "https://cointelegraph.es/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "25/12 13:00 UTC",
-   "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-   "text": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
-   "src": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "25/12 12:30 UTC",
-   "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-   "text": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
-   "src": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "25/12 09:42 UTC",
-   "title": "Bitcoin alcanza los 50.000 dólares por primera vez en 2 semanas mientras se mantiene el repunte de Santa Claus",
-   "text": "Bitcoin subió a su nivel más alto desde el 10 de diciembre el día de Navidad, pero una posible «cruz de la muerte» en enero podría indicar una mayor debilidad.",
-   "src": "https://cointelegraph.es/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "d": "28/12 01:41 UTC",
+   "title": "El exploit navideño de Coinbase y el repunte navideño de Bitcoin: Hodler’s Digest",
+   "text": "Los hackers de criptomonedas no se tomaron libre la Navidad: Coinbase estuvo entre las empresas atacadas durante las fiestas. Mientras tanto, Bitcoin recuperó brevemente los…",
+   "src": "https://cointelegraph.es/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "calendar": [
