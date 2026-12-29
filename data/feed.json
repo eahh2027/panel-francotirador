@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-29T01:53:12Z",
+ "updated": "2026-12-29T13:00:21Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "29/12 12:58 UTC",
+   "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+   "text": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.",
+   "src": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "29/12 12:11 UTC",
+   "title": "Kazajistán incorpora Bitcoin minado a su reserva de criptomonedas, afirma un ministro",
+   "text": "Kazajistán está incorporando Bitcoin procedente de su primer proyecto minero estratégico a su reserva nacional de criptomonedas, cuyo tamaño actual sigue sin estar claro.",
+   "src": "https://cointelegraph.es/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "29/12 11:15 UTC",
+   "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+   "text": "The largest stablecoin's share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin's rebound.",
+   "src": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "29/12 11:00 UTC",
+   "title": "Las salidas de capital de Bitcoin alcanzan un ritmo «récord» mientras la capitalización realizada cae un 6,6 %",
+   "text": "Bitcoin se recuperó un 25 % desde su mínimo de diciembre de 40.800 $, pero los inversores siguieron materializando pérdidas mientras las monedas compradas anteriormente…",
+   "src": "https://cointelegraph.es/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "29/12 08:29 UTC",
+   "title": "Los ETF de Bitcoin prolongan la recuperación navideña con entradas de 449 millones de dólares en tres días",
+   "text": "James Butterfill, de CoinShares, dijo que las retiradas del año ascienden a apenas el 13 % de las entradas netas que los ETF de Bitcoin al contado de EE. UU. captaron en sus…",
+   "src": "https://cointelegraph.es/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "29/12 05:10 UTC",
+   "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+   "text": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under…",
+   "src": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "29/12 04:52 UTC",
+   "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+   "text": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.",
+   "src": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
+  },
   {
    "tag": "Cointelegraph",
    "d": "29/12 00:20 UTC",
@@ -14,55 +63,6 @@
    "title": "Aave aprueba hasta 63 millones de dólares para saldar la deuda del exploit de Kelp en Ethereum",
    "text": "La contribución podría reducir las tenencias de la tesorería de Aave fuera de su token nativo, lo que plantea dudas sobre la financiación del crecimiento futuro y las recompras…",
    "src": "https://cointelegraph.es/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "28/12 20:34 UTC",
-   "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-   "text": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges,…",
-   "src": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "28/12 19:17 UTC",
-   "title": "El oro afronta su peor año desde 2013 y Bitcoin se prepara para pérdidas anuales consecutivas",
-   "text": "Las compras de los bancos centrales y las entradas de capital en ETF han amortiguado la caída del oro, mientras que los ETF de Bitcoin al contado de Estados Unidos afrontan su…",
-   "src": "https://cointelegraph.es/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "28/12 16:43 UTC",
-   "title": "Bitcoin se mantiene cerca de los 48.500 dólares mientras los ataques de EE. UU. contra Cuba pesan sobre las acciones",
-   "text": "El dólar estadounidense se mantuvo cerca de un máximo de 21 meses, mientras los operadores de Bitcoin afrontaban posibles liquidaciones de posiciones cortas alrededor de los…",
-   "src": "https://cointelegraph.es/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "28/12 14:17 UTC",
-   "title": "Strategy pausa las compras de Bitcoin y recompra acciones STRC por 243 millones de dólares",
-   "text": "Strategy recaudó 300 millones de dólares mediante la venta de acciones ordinarias, utilizando los ingresos para recomprar acciones preferentes y añadir 57,4 millones de dólares…",
-   "src": "https://cointelegraph.es/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "28/12 10:36 UTC",
-   "title": "El ataque a Cuba ensombrece las perspectivas del precio de BTC en 50.000 dólares: tres cosas que debes saber sobre Bitcoin esta semana",
-   "text": "Bitcoin retrocedió desde máximos de dos semanas mientras los operadores evaluaban los ataques militares de EE. UU. contra Cuba y la transferencia de 1.660 millones de dólares…",
-   "src": "https://cointelegraph.es/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "28/12 10:20 UTC",
-   "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-   "text": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards.",
-   "src": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "28/12 08:35 UTC",
-   "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-   "text": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.",
-   "src": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
   }
  ],
  "calendar": [
