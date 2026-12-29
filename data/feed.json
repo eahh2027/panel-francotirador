@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-28T13:05:05Z",
+ "updated": "2026-12-29T01:53:12Z",
  "news": [
+  {
+   "tag": "Cointelegraph",
+   "d": "29/12 00:20 UTC",
+   "title": "La propuesta de Aave busca acelerar el desmantelamiento de préstamos de ETH apalancados por 477 millones de dólares",
+   "text": "Casi dos tercios de los préstamos están respaldados por el rsETH de Kelp DAO, el token que estuvo en el centro del exploit de 292 millones de dólares de abril.",
+   "src": "https://cointelegraph.es/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "28/12 20:56 UTC",
+   "title": "Aave aprueba hasta 63 millones de dólares para saldar la deuda del exploit de Kelp en Ethereum",
+   "text": "La contribución podría reducir las tenencias de la tesorería de Aave fuera de su token nativo, lo que plantea dudas sobre la financiación del crecimiento futuro y las recompras…",
+   "src": "https://cointelegraph.es/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "28/12 20:34 UTC",
+   "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+   "text": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges,…",
+   "src": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "28/12 19:17 UTC",
+   "title": "El oro afronta su peor año desde 2013 y Bitcoin se prepara para pérdidas anuales consecutivas",
+   "text": "Las compras de los bancos centrales y las entradas de capital en ETF han amortiguado la caída del oro, mientras que los ETF de Bitcoin al contado de Estados Unidos afrontan su…",
+   "src": "https://cointelegraph.es/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "28/12 16:43 UTC",
+   "title": "Bitcoin se mantiene cerca de los 48.500 dólares mientras los ataques de EE. UU. contra Cuba pesan sobre las acciones",
+   "text": "El dólar estadounidense se mantuvo cerca de un máximo de 21 meses, mientras los operadores de Bitcoin afrontaban posibles liquidaciones de posiciones cortas alrededor de los…",
+   "src": "https://cointelegraph.es/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "28/12 14:17 UTC",
+   "title": "Strategy pausa las compras de Bitcoin y recompra acciones STRC por 243 millones de dólares",
+   "text": "Strategy recaudó 300 millones de dólares mediante la venta de acciones ordinarias, utilizando los ingresos para recomprar acciones preferentes y añadir 57,4 millones de dólares…",
+   "src": "https://cointelegraph.es/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "tag": "Cointelegraph",
    "d": "28/12 10:36 UTC",
@@ -21,51 +63,16 @@
    "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
    "text": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.",
    "src": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "28/12 07:54 UTC",
-   "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-   "text": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.",
-   "src": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "28/12 07:07 UTC",
-   "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-   "text": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight.",
-   "src": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "28/12 05:08 UTC",
-   "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-   "text": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the…",
-   "src": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "28/12 04:04 UTC",
-   "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-   "text": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest…",
-   "src": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "28/12 03:28 UTC",
-   "title": "Bitcoin cae a 48,5 mil dólares mientras el repunte navideño vuelve a perder impulso",
-   "text": "Bitcoin ha caído entre Navidad y Nochevieja en siete de los últimos 10 años.",
-   "src": "https://cointelegraph.es/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "28/12 01:41 UTC",
-   "title": "El exploit navideño de Coinbase y el repunte navideño de Bitcoin: Hodler’s Digest",
-   "text": "Los hackers de criptomonedas no se tomaron libre la Navidad: Coinbase estuvo entre las empresas atacadas durante las fiestas. Mientras tanto, Bitcoin recuperó brevemente los…",
-   "src": "https://cointelegraph.es/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "calendar": [
+  {
+   "iso": "2026-12-28T09:30:00-05:00",
+   "title": "President Trump Speaks",
+   "imp": 3,
+   "note": "",
+   "src": "https://www.forexfactory.com/calendar"
+  },
   {
    "iso": "2026-12-30T14:00:00-05:00",
    "title": "Minutas de la Fed",
