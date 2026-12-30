@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-29T13:00:21Z",
+ "updated": "2026-12-30T01:03:49Z",
  "news": [
   {
-   "tag": "CoinDesk",
-   "d": "29/12 12:58 UTC",
-   "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-   "text": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.",
-   "src": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve"
+   "tag": "Cointelegraph",
+   "d": "29/12 23:02 UTC",
+   "title": "21Shares cerrará 9 ETF cripto en Estados Unidos en enero",
+   "text": "Los cierres más recientes incluyen ETF de staking de Ethereum y Solana, además de un ETF de Dogecoin, tras una «revisión rutinaria» de la oferta de productos del gestor de…",
+   "src": "https://cointelegraph.es/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "tag": "Cointelegraph",
-   "d": "29/12 12:11 UTC",
-   "title": "Kazajistán incorpora Bitcoin minado a su reserva de criptomonedas, afirma un ministro",
-   "text": "Kazajistán está incorporando Bitcoin procedente de su primer proyecto minero estratégico a su reserva nacional de criptomonedas, cuyo tamaño actual sigue sin estar claro.",
-   "src": "https://cointelegraph.es/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "29/12 11:15 UTC",
-   "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-   "text": "The largest stablecoin's share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin's rebound.",
-   "src": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin"
+   "d": "29/12 22:12 UTC",
+   "title": "Strategy añade 2.500 BTC, pero sus tenencias de Bitcoin por acción caen un 5%",
+   "text": "Strategy gastó 1.170 millones de dólares en recomprar acciones preferentes en cuatro semanas, más de 10 veces su inversión en Bitcoin.",
+   "src": "https://cointelegraph.es/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "tag": "Cointelegraph",
-   "d": "29/12 11:00 UTC",
-   "title": "Las salidas de capital de Bitcoin alcanzan un ritmo «récord» mientras la capitalización realizada cae un 6,6 %",
-   "text": "Bitcoin se recuperó un 25 % desde su mínimo de diciembre de 40.800 $, pero los inversores siguieron materializando pérdidas mientras las monedas compradas anteriormente…",
-   "src": "https://cointelegraph.es/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "d": "29/12 22:09 UTC",
+   "title": "El año de stablecoins de USD 1 billón de Polygon sigue al giro hacia los pagos",
+   "text": "Polygon procesó un récord de 2.400 millones de transacciones en 2026 mientras expandía su negocio de pagos en mercados emergentes y buscaba nuevas fuentes de ingresos.",
+   "src": "https://cointelegraph.es/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "tag": "Cointelegraph",
-   "d": "29/12 08:29 UTC",
-   "title": "Los ETF de Bitcoin prolongan la recuperación navideña con entradas de 449 millones de dólares en tres días",
-   "text": "James Butterfill, de CoinShares, dijo que las retiradas del año ascienden a apenas el 13 % de las entradas netas que los ETF de Bitcoin al contado de EE. UU. captaron en sus…",
-   "src": "https://cointelegraph.es/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "29/12 05:10 UTC",
-   "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-   "text": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under…",
-   "src": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "29/12 04:52 UTC",
-   "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-   "text": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.",
-   "src": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
+   "d": "29/12 21:59 UTC",
+   "title": "El prestamista de Solana Save cerrará tras un exploit, alegando riesgos de seguridad de la IA",
+   "text": "Save está cesando sus operaciones después de más de cinco años, tras un exploit de 10.000 dólares que afectó a tres de sus pools de préstamos.",
+   "src": "https://cointelegraph.es/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "tag": "Cointelegraph",
-   "d": "29/12 00:20 UTC",
-   "title": "La propuesta de Aave busca acelerar el desmantelamiento de préstamos de ETH apalancados por 477 millones de dólares",
-   "text": "Casi dos tercios de los préstamos están respaldados por el rsETH de Kelp DAO, el token que estuvo en el centro del exploit de 292 millones de dólares de abril.",
-   "src": "https://cointelegraph.es/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "d": "29/12 20:35 UTC",
+   "title": "Ethereum pausará la penalización de atestadores ante las preocupaciones de seguridad relacionadas con la IA",
+   "text": "La actualización del 7 de enero busca proteger a los validadores de sanciones financieras masivas mientras Ethereum adopta firmas resistentes a la computación cuántica.",
+   "src": "https://cointelegraph.es/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "tag": "Cointelegraph",
-   "d": "28/12 20:56 UTC",
-   "title": "Aave aprueba hasta 63 millones de dólares para saldar la deuda del exploit de Kelp en Ethereum",
-   "text": "La contribución podría reducir las tenencias de la tesorería de Aave fuera de su token nativo, lo que plantea dudas sobre la financiación del crecimiento futuro y las recompras…",
-   "src": "https://cointelegraph.es/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "d": "29/12 17:41 UTC",
+   "title": "El exchange cripto Brasil Bitcoin detiene sus operaciones tras un presunto hackeo de 6,7 millones de dólares",
+   "text": "El incidente ocurrió menos de tres semanas después de que el exchange brasileño publicara su primer informe de prueba de reservas tras una orden judicial.",
+   "src": "https://cointelegraph.es/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "29/12 16:52 UTC",
+   "title": "Bitcoin afronta un riesgo de caída hasta los 45.000 dólares a medida que suben los rendimientos de los bonos del Tesoro de EE. UU.",
+   "text": "Bitcoin podría caer hacia los 45.000 dólares, ya que la incertidumbre geopolítica y las preocupaciones sobre la política monetaria impulsan al alza los rendimientos de los…",
+   "src": "https://cointelegraph.es/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "29/12 15:00 UTC",
+   "title": "Las stablecoins están cambiando la forma de pensar de Wall Street sobre las blockchains: co-CEO de Kraken",
+   "text": "Hace una década, los bancos de Wall Street intentaron replicar la tecnología blockchain en redes privadas, eliminando una de sus características definitorias.",
+   "src": "https://cointelegraph.es/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "29/12 13:46 UTC",
+   "title": "Metaplanet invierte en la fintech japonesa Nudge y planea una tarjeta con recompensas en Bitcoin",
+   "text": "La tarjeta de crédito prevista recompensará las compras cotidianas con Bitcoin y permitirá a los clientes pagar sus saldos usando la stablecoin JPYC vinculada al yen.",
+   "src": "https://cointelegraph.es/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "calendar": [
