@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-31T07:55:27Z",
+ "updated": "2026-12-31T22:38:41Z",
  "news": [
+  {
+   "tag": "Cointelegraph",
+   "d": "31/12 16:59 UTC",
+   "title": "Investigador de Ethereum insta a retirar fondos de protocolos de privacidad y advierte que hay 500 millones de dólares en riesgo",
+   "text": "Justin Drake advirtió que los pools que dependen de la curva elíptica BN254 podrían vaciarse en cuestión de días o semanas, aunque no presentó pruebas verificables públicamente.",
+   "src": "https://cointelegraph.es/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "CoinDesk",
+   "d": "31/12 16:02 UTC",
+   "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+   "text": "The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.",
+   "src": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "31/12 10:25 UTC",
+   "title": "Las direcciones activas de Bitcoin caen un 11% en una semana, hasta su nivel más bajo desde 2019",
+   "text": "Las comisiones de transacción de Bitcoin cayeron a su nivel más bajo desde enero de 2020, incluso cuando el número de transacciones diarias aumentó un 37% durante la semana de…",
+   "src": "https://cointelegraph.es/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "tag": "Cointelegraph",
+   "d": "31/12 08:38 UTC",
+   "title": "Los ETF de Bitcoin captan 53 millones de dólares en la penúltima jornada de negociación de 2026",
+   "text": "Los ETF de Bitcoin al contado de EE. UU. se encaminan a su primer año de salidas netas desde su lanzamiento en 2024, después de que los inversores retiraran hasta ahora 7.340…",
+   "src": "https://cointelegraph.es/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "tag": "Cointelegraph",
    "d": "31/12 05:09 UTC",
@@ -35,34 +63,6 @@
    "title": "Nueva York reforma las normas sobre stablecoins antes de la entrada en vigor de la GENIUS Act",
    "text": "El estado actualizó su marco regulatorio mientras busca la certificación federal para continuar supervisando a los emisores de stablecoins.",
    "src": "https://cointelegraph.es/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/12 19:32 UTC",
-   "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-   "text": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.",
-   "src": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "30/12 19:09 UTC",
-   "title": "Investigador de Ethereum afirma que un avance de la IA podría debilitar la seguridad de las billeteras de criptomonedas",
-   "text": "Investigadores afirman haber desarrollado un método más rápido para atacar dos curvas elípticas usando computadoras convencionales, aunque Bitcoin y Ethereum no enfrentan una…",
-   "src": "https://cointelegraph.es/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/12 16:47 UTC",
-   "title": "New York says new stablecoin regime meets GENIUS Act standards",
-   "text": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days.",
-   "src": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "30/12 16:21 UTC",
-   "title": "Por qué Coinbase podría necesitar una nueva cámara de compensación para los perpetuos de Bitcoin",
-   "text": "Una impugnación legal de CME podría obligar a Coinbase a buscar un nuevo socio de compensación para su negocio de perpetuos apalancados de Bitcoin en Estados Unidos.",
-   "src": "https://cointelegraph.es/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "calendar": [
