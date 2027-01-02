@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-02T01:57:41Z",
+ "updated": "2027-01-02T16:13:35Z",
  "news": [
+  {
+   "tag": "CoinDesk",
+   "d": "02/01 02:25 UTC",
+   "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+   "text": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" wrote…",
+   "src": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
+  },
   {
    "tag": "Cointelegraph",
    "d": "01/01 13:33 UTC",
@@ -56,13 +63,6 @@
    "title": "Bitcoin supera brevemente los 51.000 $ mientras se liquidan posiciones cortas en BTC por 350 millones de dólares",
    "text": "El repunte de Bitcoin a primera hora del jueves se produjo en medio de novedades sobre la seguridad cuántica y unas actas agresivas de la Fed.",
    "src": "https://cointelegraph.es/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "tag": "CoinDesk",
-   "d": "30/12 21:43 UTC",
-   "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-   "text": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
-   "src": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
   }
  ],
  "calendar": [
@@ -78,6 +78,13 @@
    "title": "Minutas de la Fed",
    "imp": 4,
    "note": "Suele mover fuerte a cripto.",
+   "src": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "iso": "2027-01-02T09:00:00-05:00",
+   "title": "President Trump Speaks",
+   "imp": 3,
+   "note": "",
    "src": "https://www.forexfactory.com/calendar"
   }
  ]
