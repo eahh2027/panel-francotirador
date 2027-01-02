@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-01T12:43:54Z",
+ "updated": "2027-01-02T01:57:41Z",
  "news": [
+  {
+   "tag": "Cointelegraph",
+   "d": "01/01 13:33 UTC",
+   "title": "Los ETF de Bitcoin de EE. UU. registran sus primeras salidas netas anuales, mientras los inversores retiran 7.300 millones de dólares",
+   "text": "Los ETF de Bitcoin al contado de EE. UU. captaron 155,9 millones de dólares en la última semana de negociación de 2026, cerrando un año en el que el precio de Bitcoin cayó más…",
+   "src": "https://cointelegraph.es/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "tag": "Cointelegraph",
    "d": "31/12 16:59 UTC",
@@ -56,13 +63,6 @@
    "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
    "text": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
    "src": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
-  },
-  {
-   "tag": "Cointelegraph",
-   "d": "30/12 19:38 UTC",
-   "title": "Nueva York reforma las normas sobre stablecoins antes de la entrada en vigor de la GENIUS Act",
-   "text": "El estado actualizó su marco regulatorio mientras busca la certificación federal para continuar supervisando a los emisores de stablecoins.",
-   "src": "https://cointelegraph.es/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   }
  ],
  "calendar": [
